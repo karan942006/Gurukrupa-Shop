@@ -1,0 +1,1811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gurukrupa Shop | Fancy Dress, Drapery & Festive Costumes — Devrukh, Ratnagiri</title>
+<meta name="description" content="Gurukrupa Shop, Devrukh (Ratnagiri) — premium fancy dress costumes, drapery, micron wool products & festival accessories. Shop school event costumes, mythological costumes & more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --maroon:#7A1F2B;
+  --maroon-dark:#5A1420;
+  --gold:#C9A227;
+  --saffron:#E8863B;
+  --royal:#1B3B6F;
+  --cream:#FFF8EE;
+  --cream-2:#FBF0DD;
+  --ink:#2B1810;
+  --ink-soft:#6b5a4f;
+  --white:#ffffff;
+  --shadow: 0 10px 30px rgba(122,31,43,0.12);
+  --radius: 18px;
+  --radius-sm: 10px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  overflow-x:hidden;
+}
+h1,h2,h3,.display{
+  font-family:'Rozha One',serif;
+  color:var(--maroon);
+  margin:0;
+}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+.container{max-width:1240px;margin:0 auto;padding:0 22px;}
+button{font-family:inherit;cursor:pointer;border:none;}
+::selection{background:var(--gold);color:var(--white);}
+
+/* ===== Top Bar ===== */
+.topbar{
+  background:var(--maroon-dark);
+  color:#f7e6c8;
+  font-size:12.5px;
+  letter-spacing:.3px;
+}
+.topbar .container{
+  display:flex;justify-content:space-between;align-items:center;
+  height:36px;
+}
+.topbar .left i{margin-right:6px;color:var(--gold);}
+.topbar .right a{margin-left:16px;opacity:.9;}
+.topbar .right a:hover{color:var(--gold);}
+
+/* ===== Header ===== */
+header.site{
+  background:rgba(255,248,238,.92);
+  backdrop-filter:blur(8px);
+  position:sticky;top:0;z-index:500;
+  border-bottom:1px solid rgba(122,31,43,.08);
+}
+.nav-wrap{
+  display:flex;align-items:center;gap:22px;
+  height:82px;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  flex-shrink:0;
+}
+.logo .mark{
+  width:46px;height:46px;position:relative;
+}
+.logo .mark svg{width:100%;height:100%;}
+.flame{
+  transform-origin:23px 14px;
+  animation:flicker 2.4s ease-in-out infinite;
+}
+@keyframes flicker{
+  0%,100%{transform:scaleY(1) scaleX(1) rotate(0deg);}
+  30%{transform:scaleY(1.08) scaleX(.95) rotate(-2deg);}
+  60%{transform:scaleY(.93) scaleX(1.05) rotate(2deg);}
+}
+.logo .word{line-height:1;}
+.logo .word .b{font-family:'Rozha One',serif;font-size:22px;color:var(--maroon);display:block;}
+.logo .word .t{font-size:10.5px;letter-spacing:2px;color:var(--saffron);text-transform:uppercase;}
+
+nav.main{display:flex;gap:26px;flex:1;}
+nav.main .navlink{
+  font-size:14.5px;font-weight:500;color:var(--ink);
+  position:relative;padding:6px 0;cursor:pointer;white-space:nowrap;
+}
+nav.main .navlink:hover{color:var(--maroon);}
+nav.main .navlink::after{
+  content:'';position:absolute;left:0;bottom:0;height:2px;width:0%;
+  background:var(--gold);transition:width .25s;
+}
+nav.main .navlink:hover::after{width:100%;}
+
+.search-box{
+  flex:1;max-width:360px;position:relative;
+}
+.search-box input{
+  width:100%;padding:11px 40px 11px 16px;border-radius:30px;
+  border:1.5px solid #e7d7b8;background:var(--white);font-size:13.5px;outline:none;
+  transition:border-color .2s;
+}
+.search-box input:focus{border-color:var(--gold);}
+.search-box i{position:absolute;right:15px;top:50%;transform:translateY(-50%);color:var(--ink-soft);}
+.autosuggest{
+  position:absolute;top:110%;left:0;right:0;background:var(--white);
+  border-radius:12px;box-shadow:var(--shadow);z-index:600;overflow:hidden;display:none;
+  max-height:320px;overflow-y:auto;
+}
+.autosuggest.show{display:block;}
+.autosuggest .sug{
+  padding:10px 16px;font-size:13px;display:flex;align-items:center;gap:10px;
+  border-bottom:1px solid #f4ebd8;
+}
+.autosuggest .sug:hover{background:var(--cream-2);cursor:pointer;}
+.autosuggest .sug img{width:34px;height:34px;object-fit:cover;border-radius:8px;}
+
+.icon-actions{display:flex;align-items:center;gap:16px;flex-shrink:0;}
+.icon-btn{
+  position:relative;width:40px;height:40px;border-radius:50%;background:var(--cream-2);
+  display:flex;align-items:center;justify-content:center;color:var(--maroon);font-size:15px;
+  transition:background .2s, transform .2s;
+}
+.icon-btn:hover{background:var(--gold);color:var(--white);transform:translateY(-2px);}
+.badge{
+  position:absolute;top:-5px;right:-5px;background:var(--saffron);color:white;
+  font-size:10px;font-weight:700;width:18px;height:18px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+}
+.hamburger{display:none;font-size:20px;color:var(--maroon);background:none;}
+
+/* ===== Buttons ===== */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:30px;
+  font-weight:600;font-size:14px;transition:transform .2s, box-shadow .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--saffron),var(--maroon));color:white;box-shadow:0 8px 20px rgba(122,31,43,.25);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(122,31,43,.35);}
+.btn-outline{background:transparent;border:1.6px solid var(--maroon);color:var(--maroon);}
+.btn-outline:hover{background:var(--maroon);color:white;}
+.btn-gold{background:var(--gold);color:white;}
+.btn-gold:hover{transform:translateY(-2px);}
+.btn-block{width:100%;justify-content:center;}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none !important;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:var(--maroon);
+  min-height:520px;
+}
+.hero-slide{
+  position:absolute;inset:0;display:flex;align-items:center;opacity:0;transition:opacity .8s ease;
+  background-size:cover;background-position:center;
+}
+.hero-slide.active{opacity:1;}
+.hero-slide::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(100deg, rgba(90,20,32,.92) 10%, rgba(90,20,32,.55) 55%, rgba(90,20,32,.15) 100%);
+}
+.hero-content{
+  position:relative;z-index:2;color:white;max-width:560px;padding:0 22px;margin-left:6%;
+}
+.hero-content .eyebrow{
+  color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:600;text-transform:uppercase;margin-bottom:14px;display:block;
+}
+.hero-content h1{
+  color:white;font-size:48px;line-height:1.15;margin-bottom:16px;
+}
+.hero-content p{font-size:15.5px;opacity:.9;margin-bottom:26px;line-height:1.6;}
+.hero-dots{
+  position:absolute;bottom:26px;left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:3;
+}
+.hero-dots span{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.4);cursor:pointer;transition:.3s;}
+.hero-dots span.active{background:var(--gold);width:24px;border-radius:6px;}
+.hero-arrow{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;
+  background:rgba(255,255,255,.18);color:white;display:flex;align-items:center;justify-content:center;font-size:16px;
+  backdrop-filter:blur(4px);
+}
+.hero-arrow:hover{background:var(--gold);}
+.hero-arrow.left{left:20px;} .hero-arrow.right{right:20px;}
+
+/* ===== Sections generic ===== */
+.section{padding:64px 0;}
+.section-head{
+  display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:34px;flex-wrap:wrap;gap:10px;
+}
+.section-head .eyebrow{
+  color:var(--saffron);font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;display:block;margin-bottom:6px;
+}
+.section-head h2{font-size:34px;}
+.viewall{font-size:13.5px;font-weight:600;color:var(--maroon);border-bottom:1.5px solid var(--maroon);padding-bottom:2px;}
+
+/* Category grid */
+.cat-grid{
+  display:grid;grid-template-columns:repeat(7,1fr);gap:18px;
+}
+.cat-card{
+  background:var(--white);border-radius:var(--radius);padding:22px 14px;text-align:center;
+  box-shadow:0 4px 14px rgba(122,31,43,.06);transition:transform .25s, box-shadow .25s;cursor:pointer;
+  border:1px solid transparent;
+}
+.cat-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold);}
+.cat-card .ic{
+  width:56px;height:56px;border-radius:50%;margin:0 auto 12px;
+  background:linear-gradient(135deg,var(--cream-2),#f2dcb0);
+  display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--maroon);
+}
+.cat-card h4{font-family:'Poppins';font-weight:600;font-size:13px;color:var(--ink);}
+
+/* Product grid & cards */
+.prod-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;
+}
+.prod-card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 14px rgba(122,31,43,.07);
+  transition:transform .25s, box-shadow .25s;position:relative;
+}
+.prod-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.prod-img-wrap{position:relative;height:220px;overflow:hidden;background:#f4e9d3;}
+.prod-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.prod-card:hover .prod-img-wrap img{transform:scale(1.08);}
+.prod-tag{
+  position:absolute;top:10px;left:10px;background:var(--saffron);color:white;font-size:10.5px;
+  font-weight:700;padding:4px 9px;border-radius:6px;letter-spacing:.4px;z-index:2;
+}
+.prod-tag.new{background:var(--royal);}
+.prod-tag.low{background:var(--maroon);}
+.wish-toggle{
+  position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.9);
+  display:flex;align-items:center;justify-content:center;color:var(--maroon);z-index:2;font-size:14px;transition:.2s;
+}
+.wish-toggle:hover{background:var(--maroon);color:white;}
+.wish-toggle.active{color:#e0264f;}
+.quick-add{
+  position:absolute;bottom:-46px;left:0;right:0;background:rgba(122,31,43,.94);color:white;text-align:center;
+  padding:11px 0;font-size:12.5px;font-weight:600;transition:bottom .25s;z-index:2;
+}
+.prod-card:hover .quick-add{bottom:0;}
+.prod-body{padding:16px 16px 18px;}
+.prod-cat{font-size:10.5px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:1px;}
+.prod-name{font-size:14.5px;font-weight:600;margin:5px 0 6px;color:var(--ink);line-height:1.35;cursor:pointer;}
+.prod-name:hover{color:var(--maroon);}
+.stars{color:var(--gold);font-size:12px;}
+.stars .muted{color:#e3d6ba;}
+.prod-price{margin-top:8px;display:flex;align-items:baseline;gap:8px;}
+.prod-price .now{font-weight:700;font-size:16px;color:var(--maroon);}
+.prod-price .old{font-size:12.5px;color:#a99;text-decoration:line-through;}
+.prod-price .off{font-size:11.5px;color:#1b8a4a;font-weight:600;}
+.stock-note{font-size:11px;margin-top:6px;font-weight:600;}
+.stock-note.low{color:var(--maroon);}
+.stock-note.ok{color:#1b8a4a;}
+.stock-note.out{color:#999;}
+
+/* Festival banner */
+.festival-banner{
+  border-radius:24px;background:linear-gradient(120deg,var(--royal),#0e2447);
+  color:white;padding:50px 40px;display:flex;align-items:center;justify-content:space-between;
+  gap:30px;overflow:hidden;position:relative;
+}
+.festival-banner::after{
+  content:'';position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,162,39,.35),transparent 70%);
+}
+.festival-banner h2{color:white;font-size:32px;}
+.festival-banner p{opacity:.85;margin:10px 0 20px;max-width:420px;font-size:14px;line-height:1.6;}
+.countdown{display:flex;gap:12px;}
+.countdown .box{
+  background:rgba(255,255,255,.12);border-radius:12px;padding:12px 16px;text-align:center;min-width:64px;
+  backdrop-filter:blur(4px);
+}
+.countdown .box .num{font-size:24px;font-weight:700;color:var(--gold);}
+.countdown .box .lab{font-size:10px;letter-spacing:1px;opacity:.75;}
+
+/* Why choose us */
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.trust-card{text-align:center;padding:26px 14px;background:var(--white);border-radius:var(--radius);box-shadow:0 4px 14px rgba(122,31,43,.06);}
+.trust-card i{font-size:26px;color:var(--saffron);margin-bottom:12px;}
+.trust-card h4{font-size:14.5px;margin-bottom:6px;color:var(--ink);font-weight:600;}
+.trust-card p{font-size:12.5px;color:var(--ink-soft);line-height:1.5;}
+
+/* Testimonials */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.testi-card{background:var(--white);padding:26px;border-radius:var(--radius);box-shadow:0 4px 14px rgba(122,31,43,.06);}
+.testi-card .stars{margin-bottom:10px;}
+.testi-card p{font-size:13.5px;color:var(--ink-soft);line-height:1.6;font-style:italic;}
+.testi-user{display:flex;align-items:center;gap:10px;margin-top:16px;}
+.testi-user .av{width:38px;height:38px;border-radius:50%;background:var(--cream-2);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--maroon);}
+.testi-user b{font-size:13px;display:block;}
+.testi-user span{font-size:11px;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto;}
+.faq-item{background:var(--white);border-radius:14px;margin-bottom:12px;overflow:hidden;box-shadow:0 3px 10px rgba(122,31,43,.05);}
+.faq-q{padding:18px 22px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-weight:600;font-size:14.5px;}
+.faq-q i{transition:transform .3s;color:var(--saffron);}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{padding:0 22px;max-height:0;overflow:hidden;transition:max-height .3s, padding .3s;font-size:13.5px;color:var(--ink-soft);line-height:1.6;}
+.faq-item.open .faq-a{padding:0 22px 20px;}
+
+/* Contact */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;}
+.contact-card{background:var(--white);border-radius:var(--radius);padding:30px;box-shadow:0 4px 14px rgba(122,31,43,.06);}
+.contact-card .row{display:flex;gap:12px;align-items:flex-start;margin-bottom:18px;}
+.contact-card .row i{width:36px;height:36px;border-radius:50%;background:var(--cream-2);color:var(--maroon);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.contact-card .row b{display:block;font-size:13.5px;}
+.contact-card .row span{font-size:12.5px;color:var(--ink-soft);}
+.map-embed{border-radius:var(--radius);overflow:hidden;height:100%;min-height:340px;box-shadow:0 4px 14px rgba(122,31,43,.06);}
+.map-embed iframe{width:100%;height:100%;border:0;min-height:340px;}
+.form-field{margin-bottom:14px;}
+.form-field label{font-size:12.5px;font-weight:600;display:block;margin-bottom:6px;color:var(--ink);}
+.form-field input,.form-field textarea,.form-field select{
+  width:100%;padding:11px 14px;border:1.5px solid #e7d7b8;border-radius:10px;font-family:inherit;font-size:13.5px;outline:none;background:#fffdf8;
+}
+.form-field input:focus,.form-field textarea:focus,.form-field select:focus{border-color:var(--gold);}
+
+/* Footer */
+footer{background:var(--maroon-dark);color:#f2e3c4;padding:56px 0 20px;}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:30px;margin-bottom:36px;}
+.foot-grid h5{color:var(--gold);font-size:14px;margin-bottom:16px;letter-spacing:.5px;}
+.foot-grid p, .foot-grid a{font-size:12.8px;color:#e9d8b6;opacity:.85;line-height:2;display:block;}
+.foot-grid a:hover{color:var(--gold);}
+.foot-social{display:flex;gap:10px;margin-top:14px;}
+.foot-social a{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;}
+.foot-social a:hover{background:var(--gold);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;text-align:center;font-size:11.5px;opacity:.6;}
+
+/* Floating buttons */
+.floaters{position:fixed;bottom:26px;right:22px;z-index:900;display:flex;flex-direction:column;gap:12px;align-items:flex-end;}
+.fbtn{
+  width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:white;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .2s;
+}
+.fbtn:hover{transform:scale(1.08);}
+.fbtn.wa{background:#25D366;}
+.fbtn.ai{background:linear-gradient(135deg,var(--saffron),var(--maroon));}
+.fbtn.top{background:var(--royal);width:44px;height:44px;font-size:16px;opacity:0;pointer-events:none;transition:.3s;}
+.fbtn.top.show{opacity:1;pointer-events:auto;}
+
+/* ===== Cart Drawer ===== */
+.overlay{position:fixed;inset:0;background:rgba(20,10,8,.5);z-index:990;opacity:0;pointer-events:none;transition:opacity .3s;}
+.overlay.show{opacity:1;pointer-events:auto;}
+.drawer{
+  position:fixed;top:0;right:-440px;width:420px;height:100%;background:var(--cream);z-index:995;
+  box-shadow:-10px 0 30px rgba(0,0,0,.2);transition:right .35s ease;display:flex;flex-direction:column;
+}
+.drawer.show{right:0;}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid #ecdcb8;}
+.drawer-head h3{font-size:20px;}
+.drawer-close{width:34px;height:34px;border-radius:50%;background:var(--cream-2);display:flex;align-items:center;justify-content:center;color:var(--maroon);}
+.drawer-body{flex:1;overflow-y:auto;padding:18px 22px;}
+.cart-item{display:flex;gap:12px;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid #f0e2c4;}
+.cart-item img{width:64px;height:64px;object-fit:cover;border-radius:10px;flex-shrink:0;}
+.cart-item .ci-info{flex:1;}
+.cart-item .ci-info h5{font-size:13px;font-weight:600;margin-bottom:4px;}
+.cart-item .ci-info span{font-size:11.5px;color:var(--ink-soft);}
+.qty-ctrl{display:flex;align-items:center;gap:8px;margin-top:8px;}
+.qty-ctrl button{width:24px;height:24px;border-radius:6px;background:var(--cream-2);color:var(--maroon);font-weight:700;font-size:13px;}
+.qty-ctrl span{font-size:13px;font-weight:600;min-width:16px;text-align:center;}
+.ci-remove{color:#c0405a;font-size:12px;margin-left:auto;cursor:pointer;}
+.ci-price{font-weight:700;color:var(--maroon);font-size:13.5px;white-space:nowrap;}
+.empty-cart{text-align:center;padding:60px 10px;color:var(--ink-soft);}
+.empty-cart i{font-size:40px;color:#e3cf9d;margin-bottom:14px;}
+.drawer-foot{padding:18px 22px 24px;border-top:1px solid #ecdcb8;}
+.free-ship-bar{margin-bottom:14px;}
+.free-ship-bar .track{height:7px;background:#ecdcb8;border-radius:6px;overflow:hidden;}
+.free-ship-bar .fill{height:100%;background:linear-gradient(90deg,var(--saffron),var(--gold));border-radius:6px;transition:width .4s;}
+.free-ship-bar p{font-size:11.5px;margin:8px 0 0;color:var(--ink-soft);}
+.coupon-row{display:flex;gap:8px;margin-bottom:14px;}
+.coupon-row input{flex:1;padding:10px 12px;border-radius:8px;border:1.5px solid #e7d7b8;font-size:12.5px;outline:none;}
+.subtot-row{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px;color:var(--ink-soft);}
+.subtot-row.total{font-weight:700;color:var(--ink);font-size:16px;margin:10px 0 16px;}
+.coupon-msg{font-size:11.5px;margin-bottom:10px;font-weight:600;}
+.coupon-msg.ok{color:#1b8a4a;} .coupon-msg.bad{color:#c0405a;}
+
+/* ===== Modal generic ===== */
+.modal{
+  position:fixed;inset:0;z-index:996;display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .25s;padding:20px;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-box{
+  background:var(--white);border-radius:20px;max-width:900px;width:100%;max-height:88vh;overflow-y:auto;position:relative;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;background:var(--cream-2);color:var(--maroon);display:flex;align-items:center;justify-content:center;z-index:5;}
+.pd-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;}
+.pd-gallery{padding:26px;background:#faf1de;}
+.pd-main-img{border-radius:16px;overflow:hidden;height:340px;margin-bottom:12px;background:#fff;}
+.pd-main-img img{width:100%;height:100%;object-fit:cover;transition:transform .3s;}
+.pd-main-img:hover img{transform:scale(1.15);cursor:zoom-in;}
+.pd-thumbs{display:flex;gap:8px;}
+.pd-thumbs img{width:56px;height:56px;object-fit:cover;border-radius:8px;cursor:pointer;border:2px solid transparent;opacity:.7;}
+.pd-thumbs img.active{border-color:var(--gold);opacity:1;}
+.pd-info{padding:30px;}
+.pd-info .prod-cat{margin-bottom:6px;}
+.pd-info h2{font-size:23px;line-height:1.3;margin-bottom:10px;}
+.pd-info .stars{margin-bottom:12px;}
+.pd-info .stars span.count{color:var(--ink-soft);font-size:12px;margin-left:6px;}
+.pd-price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:16px;}
+.pd-price-row .now{font-size:24px;font-weight:700;color:var(--maroon);}
+.pd-desc{font-size:13px;color:var(--ink-soft);line-height:1.7;margin-bottom:18px;}
+.variant-group{margin-bottom:16px;}
+.variant-group label{font-size:12.5px;font-weight:600;display:block;margin-bottom:8px;}
+.variant-opts{display:flex;gap:8px;flex-wrap:wrap;}
+.variant-opts .opt{
+  padding:8px 15px;border:1.5px solid #e7d7b8;border-radius:8px;font-size:12.5px;cursor:pointer;transition:.2s;
+}
+.variant-opts .opt.active{background:var(--maroon);color:white;border-color:var(--maroon);}
+.pd-stock{font-size:12.5px;font-weight:600;margin-bottom:16px;}
+.pd-qty{display:flex;align-items:center;gap:14px;margin-bottom:20px;}
+.pd-qty .qty-ctrl button{width:30px;height:30px;}
+.pd-actions{display:flex;gap:10px;margin-bottom:18px;}
+.pincode-row{display:flex;gap:8px;margin-bottom:6px;}
+.pincode-row input{flex:1;padding:9px 12px;border-radius:8px;border:1.5px solid #e7d7b8;font-size:12.5px;}
+.pincode-msg{font-size:12px;font-weight:600;}
+.related-strip{padding:24px 30px;border-top:1px solid #f0e2c4;}
+.related-strip h4{font-size:14px;margin-bottom:14px;color:var(--ink);}
+.rel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+.rel-card{cursor:pointer;}
+.rel-card img{height:90px;width:100%;object-fit:cover;border-radius:10px;margin-bottom:6px;}
+.rel-card p{font-size:11px;font-weight:600;line-height:1.3;}
+.rel-card .price{font-size:11.5px;color:var(--maroon);font-weight:700;}
+
+/* Auth modal */
+.auth-box{max-width:400px;padding:38px 32px;text-align:center;}
+.auth-box .mark{width:50px;height:50px;margin:0 auto 12px;}
+.auth-box h3{font-size:20px;margin-bottom:6px;}
+.auth-box p{font-size:12.5px;color:var(--ink-soft);margin-bottom:22px;}
+.otp-boxes{display:flex;gap:8px;justify-content:center;margin:16px 0;}
+.otp-boxes input{width:42px;height:48px;text-align:center;font-size:18px;border:1.5px solid #e7d7b8;border-radius:10px;outline:none;}
+.otp-boxes input:focus{border-color:var(--gold);}
+.hint{font-size:11px;color:var(--saffron);margin-top:10px;}
+
+/* Filter bar for shop view */
+.shop-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px;}
+.filter-chips{display:flex;gap:8px;flex-wrap:wrap;}
+.chip{padding:8px 16px;border-radius:20px;background:var(--white);border:1.5px solid #e7d7b8;font-size:12.5px;cursor:pointer;transition:.2s;}
+.chip.active{background:var(--maroon);color:white;border-color:var(--maroon);}
+.sort-select{padding:9px 14px;border-radius:20px;border:1.5px solid #e7d7b8;background:white;font-size:12.5px;}
+.price-range{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink-soft);}
+.price-range input[type=range]{width:130px;accent-color:var(--maroon);}
+
+/* Toasts */
+.toast-wrap{position:fixed;top:90px;right:22px;z-index:1200;display:flex;flex-direction:column;gap:10px;}
+.toast{
+  background:var(--ink);color:white;padding:13px 20px;border-radius:12px;font-size:13px;box-shadow:0 8px 20px rgba(0,0,0,.25);
+  display:flex;align-items:center;gap:10px;min-width:220px;transform:translateX(120%);transition:transform .35s;
+}
+.toast.show{transform:translateX(0);}
+.toast i{color:var(--gold);}
+.toast.err i{color:#ff8080;}
+
+/* AI Chat widget */
+.chat-panel{
+  position:fixed;bottom:96px;right:22px;width:340px;height:440px;background:var(--white);border-radius:18px;
+  box-shadow:0 15px 40px rgba(0,0,0,.25);z-index:960;display:flex;flex-direction:column;overflow:hidden;
+  transform:scale(.9) translateY(20px);opacity:0;pointer-events:none;transition:.25s;
+}
+.chat-panel.show{transform:scale(1) translateY(0);opacity:1;pointer-events:auto;}
+.chat-head{background:linear-gradient(135deg,var(--saffron),var(--maroon));color:white;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;}
+.chat-head b{font-size:14px;display:block;}
+.chat-head span{font-size:11px;opacity:.85;}
+.chat-body{flex:1;overflow-y:auto;padding:16px;background:var(--cream);}
+.msg{max-width:80%;padding:10px 14px;border-radius:14px;font-size:12.5px;margin-bottom:10px;line-height:1.5;}
+.msg.bot{background:var(--white);border:1px solid #ecdcb8;border-bottom-left-radius:4px;}
+.msg.user{background:var(--maroon);color:white;margin-left:auto;border-bottom-right-radius:4px;}
+.chat-input{display:flex;border-top:1px solid #ecdcb8;padding:10px;gap:8px;background:white;}
+.chat-input input{flex:1;border:1px solid #e7d7b8;border-radius:20px;padding:9px 14px;font-size:12.5px;outline:none;}
+.chat-input button{width:38px;height:38px;border-radius:50%;background:var(--maroon);color:white;flex-shrink:0;}
+.chat-suggests{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 10px;}
+.chat-suggests span{background:var(--cream-2);padding:6px 10px;border-radius:14px;font-size:11px;cursor:pointer;color:var(--maroon);}
+
+/* Order tracking */
+.track-steps{display:flex;justify-content:space-between;margin:26px 0;position:relative;}
+.track-steps::before{content:'';position:absolute;top:14px;left:0;right:0;height:3px;background:#ecdcb8;z-index:0;}
+.track-steps .prog{position:absolute;top:14px;left:0;height:3px;background:var(--saffron);z-index:1;transition:width .5s;}
+.tstep{position:relative;z-index:2;text-align:center;flex:1;}
+.tstep .dot{width:30px;height:30px;border-radius:50%;background:#ecdcb8;color:white;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;font-size:13px;}
+.tstep.done .dot{background:var(--saffron);}
+.tstep p{font-size:10px;color:var(--ink-soft);max-width:70px;margin:0 auto;line-height:1.3;}
+.tstep.done p{color:var(--maroon);font-weight:600;}
+
+/* Admin */
+.admin-panel{padding:40px 0 80px;}
+.admin-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:30px;}
+.astat{background:var(--white);border-radius:16px;padding:22px;box-shadow:0 4px 14px rgba(122,31,43,.06);}
+.astat i{font-size:20px;color:var(--saffron);margin-bottom:10px;}
+.astat h3{font-size:26px;color:var(--ink);font-family:'Poppins';font-weight:700;}
+.astat span{font-size:12px;color:var(--ink-soft);}
+.admin-table{width:100%;border-collapse:collapse;background:var(--white);border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(122,31,43,.06);}
+.admin-table th{background:var(--maroon);color:white;padding:12px 14px;text-align:left;font-size:12.5px;}
+.admin-table td{padding:12px 14px;font-size:12.5px;border-bottom:1px solid #f0e2c4;}
+.admin-table tr:last-child td{border-bottom:none;}
+.pill{padding:4px 10px;border-radius:20px;font-size:10.5px;font-weight:700;}
+.pill.low{background:#fde3e3;color:#c0405a;}
+.pill.ok{background:#dcf3e4;color:#1b8a4a;}
+.admin-tabs{display:flex;gap:10px;margin-bottom:24px;}
+.admin-tabs button{padding:10px 20px;border-radius:10px;background:var(--white);font-size:12.5px;font-weight:600;color:var(--ink-soft);}
+.admin-tabs button.active{background:var(--maroon);color:white;}
+.hidden-view{display:none;}
+
+/* Hero small badges scroller */
+.marquee-badges{background:var(--cream-2);padding:10px 0;overflow:hidden;border-bottom:1px solid #ecdcb8;}
+.marquee-inner{display:flex;gap:40px;animation:scrollx 22s linear infinite;white-space:nowrap;}
+@keyframes scrollx{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+.marquee-inner span{font-size:12px;color:var(--maroon);font-weight:600;display:flex;align-items:center;gap:6px;}
+.marquee-inner span i{color:var(--gold);}
+
+/* Recently viewed */
+.rv-strip{display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;}
+.rv-strip .prod-card{min-width:220px;}
+
+/* Responsive */
+@media(max-width:1050px){
+  .cat-grid{grid-template-columns:repeat(4,1fr);}
+  .prod-grid{grid-template-columns:repeat(3,1fr);}
+  .trust-grid,.testi-grid{grid-template-columns:repeat(2,1fr);}
+  .pd-grid{grid-template-columns:1fr;}
+  .contact-wrap{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:760px){
+  nav.main{display:none;}
+  .search-box{display:none;}
+  .hamburger{display:block;}
+  .hero-content h1{font-size:32px;}
+  .cat-grid{grid-template-columns:repeat(2,1fr);}
+  .prod-grid{grid-template-columns:repeat(2,1fr);}
+  .trust-grid,.testi-grid,.admin-stat-grid,.rel-grid{grid-template-columns:1fr 1fr;}
+  .drawer{width:100%;right:-100%;}
+  .festival-banner{flex-direction:column;text-align:center;}
+  .chat-panel{width:92vw;right:4vw;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== TOP BAR ===================== -->
+<div class="topbar">
+  <div class="container">
+    <div class="left"><i class="fa-solid fa-map-marker-alt"></i>Kanjivara, Devrukh, Tal. Sangmeshwar, Dist. Ratnagiri, MH</div>
+    <div class="right">
+      <a href="tel:+919999999999"><i class="fa-solid fa-phone"></i> +91 99999 99999</a>
+      <a href="#" onclick="return false;"><i class="fa-brands fa-instagram"></i> @gurukrupashop</a>
+      <a href="#" onclick="return false;"><i class="fa-solid fa-truck"></i> Free delivery above ₹1000</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site">
+  <div class="container nav-wrap">
+    <button class="hamburger" onclick="toggleMobileNav()"><i class="fa-solid fa-bars"></i></button>
+    <div class="logo" onclick="goHome()" style="cursor:pointer">
+      <div class="mark">
+        <svg viewBox="0 0 46 46">
+          <ellipse cx="23" cy="34" rx="18" ry="7" fill="#C9A227"/>
+          <ellipse cx="23" cy="32" rx="14" ry="5" fill="#7A1F2B"/>
+          <path class="flame" d="M23 26 C19 20, 21 14, 23 10 C25 14, 27 20, 23 26 Z" fill="#E8863B"/>
+          <path class="flame" d="M23 22 C21.5 18.5, 22.5 15, 23 13 C23.5 15, 24.5 18.5, 23 22 Z" fill="#FFD877"/>
+        </svg>
+      </div>
+      <div class="word"><span class="b">Gurukrupa</span><span class="t">Shop · Since Tradition</span></div>
+    </div>
+
+    <nav class="main">
+      <span class="navlink" onclick="goHome()">Home</span>
+      <span class="navlink" onclick="openShop('all')">Shop</span>
+      <span class="navlink" onclick="openShop('Fancy Dress Costumes')">Fancy Dress</span>
+      <span class="navlink" onclick="openShop('Drapery Items')">Drapery</span>
+      <span class="navlink" onclick="openShop('Festival Accessories')">Festival</span>
+      <span class="navlink" onclick="scrollToId('blog')">Blog</span>
+      <span class="navlink" onclick="scrollToId('contact')">Contact</span>
+      <span class="navlink" onclick="openAdmin()" style="opacity:.6"><i class="fa-solid fa-lock" style="font-size:10px;margin-right:4px"></i>Admin</span>
+    </nav>
+
+    <div class="search-box">
+      <input id="searchInput" type="text" placeholder="Search 'krishna costume', 'curtains'..." oninput="handleSearchInput(this.value)" onfocus="if(this.value) showSuggest()">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <div class="autosuggest" id="autosuggest"></div>
+    </div>
+
+    <div class="icon-actions">
+      <div class="icon-btn" onclick="openAuth()" title="Account"><i class="fa-regular fa-user"></i></div>
+      <div class="icon-btn" onclick="openWishlist()" title="Wishlist"><i class="fa-regular fa-heart"></i><span class="badge" id="wishBadge">0</span></div>
+      <div class="icon-btn" onclick="openCart()" title="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge" id="cartBadge">0</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee-badges">
+  <div class="marquee-inner">
+    <span><i class="fa-solid fa-truck-fast"></i> Free Delivery above ₹1000</span>
+    <span><i class="fa-solid fa-rotate-left"></i> 7-Day Easy Returns</span>
+    <span><i class="fa-solid fa-money-bill-wave"></i> Cash on Delivery Available</span>
+    <span><i class="fa-solid fa-shield-heart"></i> Trusted Since Generations</span>
+    <span><i class="fa-solid fa-gem"></i> Premium Festival Collections</span>
+    <span><i class="fa-solid fa-truck-fast"></i> Free Delivery above ₹1000</span>
+    <span><i class="fa-solid fa-rotate-left"></i> 7-Day Easy Returns</span>
+    <span><i class="fa-solid fa-money-bill-wave"></i> Cash on Delivery Available</span>
+    <span><i class="fa-solid fa-shield-heart"></i> Trusted Since Generations</span>
+    <span><i class="fa-solid fa-gem"></i> Premium Festival Collections</span>
+  </div>
+</div>
+
+<!-- ===================== MAIN HOME VIEW ===================== -->
+<main id="homeView">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-slide active" style="background-image:linear-gradient(120deg,#5A1420,#7A1F2B)">
+      <div class="hero-content">
+        <span class="eyebrow">Ganesh Festival Collection</span>
+        <h1>Tradition, Stitched With Pride.</h1>
+        <p>Premium fancy dress costumes, drapery & festive accessories from Gurukrupa Shop, Devrukh — trusted by schools and families across Ratnagiri.</p>
+        <button class="btn btn-primary" onclick="openShop('all')"><i class="fa-solid fa-bag-shopping"></i> Shop the Collection</button>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:linear-gradient(120deg,#1B3B6F,#0e2447)">
+      <div class="hero-content">
+        <span class="eyebrow">School Annual Day Specials</span>
+        <h1>Costumes That Steal the Stage.</h1>
+        <p>Mythological heroes, freedom fighters & profession-based costumes — sized perfectly for every school event.</p>
+        <button class="btn btn-gold" onclick="openShop('School Event Costumes')"><i class="fa-solid fa-star"></i> Explore School Costumes</button>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:linear-gradient(120deg,#8a5b12,#C9A227)">
+      <div class="hero-content">
+        <span class="eyebrow">Flat 20% Off · Limited Time</span>
+        <h1>Navratri Drapery &amp; Decor.</h1>
+        <p>Transform your stage and mandap with our decorative drapery and micron wool festive accessories.</p>
+        <button class="btn btn-primary" onclick="openShop('Drapery Items')"><i class="fa-solid fa-tags"></i> Shop Drapery</button>
+      </div>
+    </div>
+    <div class="hero-arrow left" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></div>
+    <div class="hero-arrow right" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></div>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section container">
+    <div class="section-head">
+      <div><span class="eyebrow">Browse</span><h2>Shop by Category</h2></div>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </section>
+
+  <!-- BEST SELLERS -->
+  <section class="section container">
+    <div class="section-head">
+      <div><span class="eyebrow">Customer Favourites</span><h2>Best Sellers</h2></div>
+      <span class="viewall" onclick="openShop('all')">View All →</span>
+    </div>
+    <div class="prod-grid" id="bestSellerGrid"></div>
+  </section>
+
+  <!-- FLASH SALE / FESTIVAL BANNER -->
+  <section class="section container">
+    <div class="festival-banner">
+      <div>
+        <h2>⚡ Flash Sale — Ganesh Festival Specials</h2>
+        <p>Extra 15% off on festival accessories & mythological costumes. Ends soon — grab yours before stock runs out!</p>
+        <button class="btn btn-gold" onclick="openShop('Festival Accessories')">Shop Flash Sale</button>
+      </div>
+      <div class="countdown" id="countdown">
+        <div class="box"><div class="num" id="cdH">00</div><div class="lab">HRS</div></div>
+        <div class="box"><div class="num" id="cdM">00</div><div class="lab">MIN</div></div>
+        <div class="box"><div class="num" id="cdS">00</div><div class="lab">SEC</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW ARRIVALS -->
+  <section class="section container">
+    <div class="section-head">
+      <div><span class="eyebrow">Just Launched</span><h2>New Arrivals</h2></div>
+      <span class="viewall" onclick="openShop('all')">View All →</span>
+    </div>
+    <div class="prod-grid" id="newArrivalGrid"></div>
+  </section>
+
+  <!-- RECENTLY VIEWED -->
+  <section class="section container" id="recentlySection" style="display:none">
+    <div class="section-head"><div><span class="eyebrow">Continue Browsing</span><h2>Recently Viewed</h2></div></div>
+    <div class="rv-strip" id="recentGrid"></div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section container">
+    <div class="section-head"><div><span class="eyebrow">Our Promise</span><h2>Why Choose Gurukrupa Shop</h2></div></div>
+    <div class="trust-grid">
+      <div class="trust-card"><i class="fa-solid fa-award"></i><h4>Premium Quality</h4><p>Hand-checked fabrics and craftsmanship on every costume and drapery item.</p></div>
+      <div class="trust-card"><i class="fa-solid fa-truck-fast"></i><h4>Fast Delivery</h4><p>Quick dispatch across Ratnagiri district and Maharashtra.</p></div>
+      <div class="trust-card"><i class="fa-solid fa-rotate-left"></i><h4>7-Day Easy Returns</h4><p>Not satisfied? Return within 7 days, no questions asked.</p></div>
+      <div class="trust-card"><i class="fa-solid fa-money-bill-wave"></i><h4>COD Available</h4><p>Pay online via Razorpay or choose Cash on Delivery.</p></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section container">
+    <div class="section-head"><div><span class="eyebrow">Loved By Customers</span><h2>What Our Customers Say</h2></div></div>
+    <div class="testi-grid" id="testiGrid"></div>
+  </section>
+
+  <!-- BLOG / SEO CONTENT -->
+  <section class="section container" id="blog">
+    <div class="section-head"><div><span class="eyebrow">Guides & Ideas</span><h2>From Our Blog</h2></div></div>
+    <div class="prod-grid" id="blogGrid" style="grid-template-columns:repeat(3,1fr)"></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section container">
+    <div class="section-head" style="justify-content:center;text-align:center"><div><span class="eyebrow">Have Questions?</span><h2>Frequently Asked Questions</h2></div></div>
+    <div class="faq-list" id="faqList"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section container" id="contact">
+    <div class="section-head"><div><span class="eyebrow">Get In Touch</span><h2>Visit or Contact Us</h2></div></div>
+    <div class="contact-wrap">
+      <div class="contact-card">
+        <div class="row"><i class="fa-solid fa-location-dot"></i><div><b>Store Address</b><span>Kanjivara, Devrukh, Taluka Sangmeshwar, District Ratnagiri, Maharashtra, India</span></div></div>
+        <div class="row"><i class="fa-solid fa-phone"></i><div><b>Call / WhatsApp</b><span>+91 99999 99999</span></div></div>
+        <div class="row"><i class="fa-solid fa-envelope"></i><div><b>Email</b><span>hello@gurukrupashop.in</span></div></div>
+        <div class="row"><i class="fa-brands fa-instagram"></i><div><b>Instagram</b><span>@gurukrupashop</span></div></div>
+        <form onsubmit="submitContact(event)">
+          <div class="form-field"><label>Your Name</label><input required placeholder="e.g. Priya Deshmukh"></div>
+          <div class="form-field"><label>Phone Number</label><input required placeholder="10-digit mobile number"></div>
+          <div class="form-field"><label>Message</label><textarea required rows="3" placeholder="Tell us what you're looking for..."></textarea></div>
+          <button class="btn btn-primary btn-block" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+      <div class="map-embed">
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=73.35%2C17.0%2C73.45%2C17.1&layer=mapnik" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== SHOP VIEW ===================== -->
+<main id="shopView" class="container section hidden-view">
+  <div class="section-head">
+    <div><span class="eyebrow" id="shopEyebrow">All Products</span><h2 id="shopTitle">Shop</h2></div>
+    <span class="viewall" onclick="goHome()">← Back to Home</span>
+  </div>
+  <div class="shop-toolbar">
+    <div class="filter-chips" id="filterChips"></div>
+    <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+      <div class="price-range">
+        <span>Max ₹<span id="priceVal">3000</span></span>
+        <input type="range" min="200" max="3000" value="3000" step="100" oninput="updatePriceFilter(this.value)">
+      </div>
+      <select class="sort-select" id="sortSelect" onchange="renderShop()">
+        <option value="popular">Sort: Popularity</option>
+        <option value="new">Sort: Newest</option>
+        <option value="low">Sort: Price Low → High</option>
+        <option value="high">Sort: Price High → Low</option>
+        <option value="rating">Sort: Rating</option>
+      </select>
+    </div>
+  </div>
+  <p id="resultsCount" style="font-size:12.5px;color:var(--ink-soft);margin-bottom:16px"></p>
+  <div class="prod-grid" id="shopGrid"></div>
+</main>
+
+<!-- ===================== ADMIN VIEW ===================== -->
+<main id="adminView" class="container admin-panel hidden-view">
+  <div class="section-head">
+    <div><span class="eyebrow">Admin</span><h2>Gurukrupa Shop — Admin Panel</h2></div>
+    <span class="viewall" onclick="goHome()">← Exit Admin</span>
+  </div>
+  <div class="admin-tabs">
+    <button class="active" onclick="adminTab('dash',this)">Dashboard</button>
+    <button onclick="adminTab('products',this)">Products</button>
+    <button onclick="adminTab('orders',this)">Orders</button>
+    <button onclick="adminTab('coupons',this)">Coupons</button>
+  </div>
+
+  <div id="adminDash">
+    <div class="admin-stat-grid">
+      <div class="astat"><i class="fa-solid fa-indian-rupee-sign"></i><h3 id="statRevenue">₹0</h3><span>Total Revenue</span></div>
+      <div class="astat"><i class="fa-solid fa-receipt"></i><h3 id="statOrders">0</h3><span>Orders Today</span></div>
+      <div class="astat"><i class="fa-solid fa-triangle-exclamation"></i><h3 id="statLow">0</h3><span>Low Stock Alerts</span></div>
+      <div class="astat"><i class="fa-solid fa-users"></i><h3 id="statCustomers">128</h3><span>Registered Customers</span></div>
+    </div>
+    <h3 style="font-size:16px;margin-bottom:14px;color:var(--ink)">Top Selling Products</h3>
+    <table class="admin-table" id="topSellingTable"><thead><tr><th>Product</th><th>Category</th><th>Units Sold</th><th>Revenue</th></tr></thead><tbody></tbody></table>
+  </div>
+
+  <div id="adminProducts" class="hidden-view">
+    <div style="display:flex;justify-content:space-between;margin-bottom:14px">
+      <button class="btn btn-outline" onclick="showToast('Bulk upload via Excel/CSV — demo only','fa-file-excel')"><i class="fa-solid fa-file-excel"></i> Bulk Upload (Excel)</button>
+      <button class="btn btn-primary" onclick="showToast('Add Product form would open here','fa-plus')"><i class="fa-solid fa-plus"></i> Add Product</button>
+    </div>
+    <table class="admin-table"><thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th></th></tr></thead><tbody id="adminProdTable"></tbody></table>
+  </div>
+
+  <div id="adminOrders" class="hidden-view">
+    <table class="admin-table"><thead><tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Update</th></tr></thead><tbody id="adminOrdersTable"></tbody></table>
+    <p id="noOrdersMsg" style="font-size:12.5px;color:var(--ink-soft);margin-top:16px">No orders placed yet in this demo session — place an order from the storefront to see it appear here.</p>
+  </div>
+
+  <div id="adminCoupons" class="hidden-view">
+    <table class="admin-table"><thead><tr><th>Code</th><th>Type</th><th>Value</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>GANESH20</td><td>Percentage</td><td>20% off</td><td><span class="pill ok">Active</span></td></tr>
+      <tr><td>WELCOME50</td><td>Flat</td><td>₹50 off</td><td><span class="pill ok">Active</span></td></tr>
+      <tr><td>REFER50</td><td>Referral</td><td>₹50 coupon</td><td><span class="pill ok">Active</span></td></tr>
+      <tr><td>SUMMER10</td><td>Percentage</td><td>10% off</td><td><span class="pill low">Expired</span></td></tr>
+    </tbody></table>
+  </div>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <div class="mark"><svg viewBox="0 0 46 46"><ellipse cx="23" cy="34" rx="18" ry="7" fill="#C9A227"/><ellipse cx="23" cy="32" rx="14" ry="5" fill="#7A1F2B"/><path d="M23 26 C19 20, 21 14, 23 10 C25 14, 27 20, 23 26 Z" fill="#E8863B"/></svg></div>
+          <div class="word"><span class="b" style="color:#fff2d6">Gurukrupa</span><span class="t">Shop · Since Tradition</span></div>
+        </div>
+        <p style="max-width:280px">Premium fancy dress costumes, drapery, and festive accessories — proudly serving Devrukh, Sangmeshwar & Ratnagiri district.</p>
+        <div class="foot-social">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <a onclick="openShop('Fancy Dress Costumes')">Fancy Dress Costumes</a>
+        <a onclick="openShop('Drapery Items')">Drapery Items</a>
+        <a onclick="openShop('School Event Costumes')">School Event Costumes</a>
+        <a onclick="openShop('Festival Accessories')">Festival Accessories</a>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <a onclick="scrollToId('faq')">FAQ</a>
+        <a onclick="alert('Shipping & Returns Policy — demo page')">Shipping & Returns</a>
+        <a onclick="alert('Privacy Policy — demo page')">Privacy Policy</a>
+        <a onclick="alert('Terms & Conditions — demo page')">Terms & Conditions</a>
+      </div>
+      <div>
+        <h5>Local SEO Landing Pages</h5>
+        <a onclick="alert('Fancy Dress Shop in Devrukh, Ratnagiri — SEO landing page')">Fancy Dress Shop Devrukh</a>
+        <a onclick="alert('Drapery Shop Ratnagiri — SEO landing page')">Drapery Shop Ratnagiri</a>
+        <a onclick="alert('Costume Rental Devrukh — SEO landing page')">Costume Rental Devrukh</a>
+        <a onclick="alert('Micron Wool Products Ratnagiri — SEO landing page')">Micron Wool Ratnagiri</a>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 Gurukrupa Shop, Kanjivara, Devrukh, Ratnagiri, Maharashtra. All rights reserved. · Demo storefront built for illustration.</div>
+  </div>
+</footer>
+
+<!-- ===================== FLOATERS ===================== -->
+<div class="floaters">
+  <div class="fbtn top" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fa-solid fa-arrow-up"></i></div>
+  <div class="fbtn ai" onclick="toggleChat()" title="AI Shopping Assistant"><i class="fa-solid fa-robot"></i></div>
+  <a class="fbtn wa" href="https://wa.me/919999999999" target="_blank" title="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+<!-- ===================== AI CHAT PANEL ===================== -->
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-head">
+    <div><b>Gurukrupa AI Assistant</b><span>Ask me for costume recommendations</span></div>
+    <i class="fa-solid fa-xmark" style="cursor:pointer" onclick="toggleChat()"></i>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="msg bot">Namaste! 🙏 I'm your shopping assistant. Try asking: "suggest costume for school annual day" or "best dress under ₹500".</div>
+  </div>
+  <div class="chat-suggests">
+    <span onclick="chatQuick('red fancy dress for 8 year old girl')">Red dress, age 8</span>
+    <span onclick="chatQuick('best dress under 500')">Under ₹500</span>
+    <span onclick="chatQuick('krishna costume')">Krishna costume</span>
+  </div>
+  <div class="chat-input">
+    <input id="chatInput" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendChat()">
+    <button onclick="sendChat()"><i class="fa-solid fa-arrow-up"></i></button>
+  </div>
+</div>
+
+<!-- ===================== CART DRAWER ===================== -->
+<div class="overlay" id="overlay" onclick="closeAllOverlays()"></div>
+<div class="drawer" id="cartDrawer">
+  <div class="drawer-head"><h3>Your Cart</h3><div class="drawer-close" onclick="closeCart()"><i class="fa-solid fa-xmark"></i></div></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</div>
+
+<!-- WISHLIST DRAWER -->
+<div class="drawer" id="wishDrawer" style="right:-440px">
+  <div class="drawer-head"><h3>Wishlist</h3><div class="drawer-close" onclick="closeWishlist()"><i class="fa-solid fa-xmark"></i></div></div>
+  <div class="drawer-body" id="wishBody"></div>
+</div>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="modal" id="productModal">
+  <div class="modal-box" style="max-width:920px">
+    <div class="modal-close" onclick="closeModal('productModal')"><i class="fa-solid fa-xmark"></i></div>
+    <div id="productModalContent"></div>
+  </div>
+</div>
+
+<!-- AUTH MODAL -->
+<div class="modal" id="authModal">
+  <div class="modal-box auth-box">
+    <div class="modal-close" onclick="closeModal('authModal')"><i class="fa-solid fa-xmark"></i></div>
+    <div id="authContent"></div>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkoutModal">
+  <div class="modal-box" style="max-width:520px;padding:34px">
+    <div class="modal-close" onclick="closeModal('checkoutModal')"><i class="fa-solid fa-xmark"></i></div>
+    <div id="checkoutContent"></div>
+  </div>
+</div>
+
+<!-- ORDER TRACKING MODAL -->
+<div class="modal" id="trackModal">
+  <div class="modal-box" style="max-width:640px;padding:34px">
+    <div class="modal-close" onclick="closeModal('trackModal')"><i class="fa-solid fa-xmark"></i></div>
+    <div id="trackContent"></div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script>
+/* =========================================================================
+   GURUKRUPA SHOP — DEMO STOREFRONT
+   Single-file HTML/CSS/JS demo. All data is in-memory (no backend).
+   ========================================================================= */
+
+/* ---------- DUMMY PRODUCT DATA ---------- */
+const CATEGORIES = [
+  {name:"Fancy Dress Costumes", icon:"fa-mask"},
+  {name:"Drapery Items", icon:"fa-shop"},
+  {name:"Micron Wool Products", icon:"fa-yarn"},
+  {name:"Fancy Decorative Items", icon:"fa-gem"},
+  {name:"School Event Costumes", icon:"fa-graduation-cap"},
+  {name:"Cultural Program Dresses", icon:"fa-drum"},
+  {name:"Festival Accessories", icon:"fa-om"}
+];
+
+function img(seed,w=400,h=400){ return `https://picsum.photos/seed/${seed}/${w}/${h}`; }
+
+const PRODUCTS = [
+  {id:1,name:"Little Krishna Costume — Kids",cat:"Fancy Dress Costumes",price:499,old:699,rating:4.6,reviews:132,stock:6,tag:"low",desc:"Vibrant Krishna costume with peacock feather crown, dhoti and flute — perfect for Janmashtami and school events.",variants:{Size:["2-3 Yrs","4-5 Yrs","6-7 Yrs"]},images:[img("krishna1"),img("krishna2"),img("krishna3")]},
+  {id:2,name:"Rani Laxmibai Freedom Fighter Costume",cat:"Fancy Dress Costumes",price:899,old:1199,rating:4.8,reviews:88,stock:14,tag:"best",desc:"Regal warrior-queen costume with sword prop and headgear, ideal for freedom fighter theme days.",variants:{Size:["S","M","L"]},images:[img("rani1"),img("rani2"),img("rani3")]},
+  {id:3,name:"Doctor Profession Costume — Kids",cat:"Fancy Dress Costumes",price:349,old:null,rating:4.4,reviews:54,stock:22,tag:"new",desc:"Complete doctor set with coat, stethoscope prop and cap for profession-day fancy dress.",variants:{Size:["3-4 Yrs","5-6 Yrs","7-8 Yrs"]},images:[img("doc1"),img("doc2")]},
+  {id:4,name:"Peacock Costume — Animal Theme",cat:"Fancy Dress Costumes",price:599,old:799,rating:4.5,reviews:41,stock:3,tag:"low",desc:"Colourful peacock costume with feather fan tail, great for dance and animal-theme events.",variants:{Size:["4-6 Yrs","7-9 Yrs"]},images:[img("peacock1"),img("peacock2")]},
+  {id:5,name:"Mickey-style Cartoon Costume",cat:"Fancy Dress Costumes",price:649,old:null,rating:4.3,reviews:37,stock:18,tag:"new",desc:"Fun cartoon character costume with attached ears and gloves for birthday parties and school fun-days.",variants:{Size:["2-4 Yrs","5-7 Yrs"]},images:[img("cartoon1"),img("cartoon2")]},
+  {id:6,name:"Maharashtrian Nauvari Saree Set",cat:"Cultural Program Dresses",price:1299,old:1599,rating:4.9,reviews:112,stock:9,tag:"best",desc:"Traditional 9-yard style saree drape set for Lavani and folk dance performances.",variants:{Size:["Free Size"]},images:[img("nauvari1"),img("nauvari2"),img("nauvari3")]},
+  {id:7,name:"Rajasthani Ghoomar Dance Costume",cat:"Cultural Program Dresses",price:1099,old:null,rating:4.7,reviews:63,stock:11,tag:"new",desc:"Flowing lehenga-choli set with mirror work, perfect for Ghoomar and folk dance items.",variants:{Size:["S","M","L","XL"]},images:[img("ghoomar1"),img("ghoomar2")]},
+  {id:8,name:"Bhangra Punjabi Dance Costume",cat:"Cultural Program Dresses",price:999,old:1299,rating:4.6,reviews:47,stock:15,tag:null,desc:"Vibrant kurta-pajama with colourful turban for energetic Bhangra performances.",variants:{Size:["S","M","L"]},images:[img("bhangra1"),img("bhangra2")]},
+  {id:9,name:"Velvet Stage Drapery Curtain — 8ft",cat:"Drapery Items",price:1899,old:2299,rating:4.5,reviews:29,stock:7,tag:"low",desc:"Rich maroon velvet stage curtain with gold trim, ideal for school stages and mandaps.",variants:{Color:["Maroon","Royal Blue","Gold"]},images:[img("curtain1"),img("curtain2")]},
+  {id:10,name:"Decorative Backdrop Drape — Event",cat:"Drapery Items",price:1499,old:null,rating:4.4,reviews:22,stock:20,tag:"new",desc:"Flowing decorative drape for event backdrops, easy to hang, wrinkle-resistant fabric.",variants:{Color:["Saffron","White","Maroon"]},images:[img("drape1"),img("drape2")]},
+  {id:11,name:"Sheer Window Curtain Set (2pc)",cat:"Drapery Items",price:799,old:999,rating:4.2,reviews:34,stock:26,tag:null,desc:"Light, elegant sheer curtains suitable for home and small event decor.",variants:{Size:["5ft","7ft"]},images:[img("sheer1"),img("sheer2")]},
+  {id:12,name:"Micron Wool Craft Bunting Set",cat:"Micron Wool Products",price:299,old:399,rating:4.3,reviews:18,stock:40,tag:null,desc:"Colourful micron wool bunting strings for festive decoration and craft projects.",variants:{Color:["Multicolor"]},images:[img("wool1"),img("wool2")]},
+  {id:13,name:"Micron Wool Pom-Pom Costume Trim",cat:"Micron Wool Products",price:199,old:null,rating:4.1,reviews:9,stock:60,tag:"new",desc:"Soft pom-pom trims made from micron wool, used as costume accessories and decor.",variants:{Color:["Red","Gold","White"]},images:[img("wool3"),img("wool4")]},
+  {id:14,name:"Micron Wool Decorative Wall Hanging",cat:"Micron Wool Products",price:449,old:549,rating:4.4,reviews:15,stock:4,tag:"low",desc:"Handcrafted decorative wall hanging made using micron wool for festive home decor.",variants:{Size:["Small","Large"]},images:[img("wool5"),img("wool6")]},
+  {id:15,name:"Ganesh Festival Mandap Decor Kit",cat:"Festival Accessories",price:1599,old:1999,rating:4.8,reviews:76,stock:12,tag:"best",desc:"Complete decorative kit with backdrop, garlands and lighting props for Ganesh Chaturthi mandap.",variants:{Size:["Standard","Deluxe"]},images:[img("ganesh1"),img("ganesh2"),img("ganesh3")]},
+  {id:16,name:"Navratri Garba Accessory Set",cat:"Festival Accessories",price:549,old:699,rating:4.6,reviews:52,stock:17,tag:null,desc:"Dandiya sticks, bangles and mirror-work accessories set for Navratri Garba nights.",variants:{Set:["Basic","Premium"]},images:[img("navratri1"),img("navratri2")]},
+  {id:17,name:"Diwali Diya & Toran Decor Set",cat:"Festival Accessories",price:399,old:499,rating:4.5,reviews:61,stock:30,tag:"new",desc:"Traditional diyas and door toran set to light up your home this Diwali.",variants:{Set:["Diya Only","Diya + Toran"]},images:[img("diwali1"),img("diwali2")]},
+  {id:18,name:"Krishna Janmashtami Costume — Adult",cat:"Festival Accessories",price:1199,old:null,rating:4.7,reviews:33,stock:8,tag:"new",desc:"Adult-size Krishna costume set for Janmashtami performances and dahi-handi events.",variants:{Size:["M","L","XL"]},images:[img("adultkrishna1"),img("adultkrishna2")]},
+  {id:19,name:"Annual Day Sports Theme Costume",cat:"School Event Costumes",price:599,old:749,rating:4.3,reviews:26,stock:19,tag:null,desc:"Sporty costume set designed for school sports day parades and theme days.",variants:{Size:["6-8 Yrs","9-11 Yrs"]},images:[img("sports1"),img("sports2")]},
+  {id:20,name:"Cultural Day Regional Dress — Girls",cat:"School Event Costumes",price:749,old:899,rating:4.5,reviews:44,stock:5,tag:"low",desc:"Traditional regional dress set for school Cultural Day showcases, multiple states available.",variants:{Region:["Maharashtra","Punjab","Rajasthan","Gujarat"]},images:[img("cultural1"),img("cultural2")]},
+  {id:21,name:"Freedom Fighter Netaji Costume",cat:"School Event Costumes",price:849,old:null,rating:4.6,reviews:31,stock:16,tag:"new",desc:"Netaji Subhash Chandra Bose inspired uniform costume for Independence Day school events.",variants:{Size:["S","M","L"]},images:[img("netaji1"),img("netaji2")]},
+  {id:22,name:"Decorative Stage Flower Backdrop Panel",cat:"Fancy Decorative Items",price:1299,old:1599,rating:4.4,reviews:20,stock:10,tag:null,desc:"Artificial flower panel for stage and photo-booth backdrops at weddings and events.",variants:{Size:["3x3 ft","5x5 ft"]},images:[img("flower1"),img("flower2")]},
+  {id:23,name:"LED Fairy Light Decor Set (10m)",cat:"Fancy Decorative Items",price:349,old:449,rating:4.2,reviews:58,stock:45,tag:"new",desc:"Warm-white LED fairy lights for festive and event decoration, 10 meter roll.",variants:{Color:["Warm White","Multicolor"]},images:[img("led1"),img("led2")]},
+  {id:24,name:"Traditional Torans & Rangoli Stencil Kit",cat:"Fancy Decorative Items",price:299,old:null,rating:4.1,reviews:14,stock:2,tag:"low",desc:"Reusable rangoli stencils with matching toran set for festive doorway decor.",variants:{Set:["Basic","Deluxe"]},images:[img("rangoli1"),img("rangoli2")]}
+];
+
+const BLOG_POSTS = [
+  {title:"Best Fancy Dress Ideas for School Annual Day",img:img("blog1"),excerpt:"From mythological heroes to profession-based looks — practical costume ideas for every school theme."},
+  {title:"Ganesh Festival Costume & Decor Guide",img:img("blog2"),excerpt:"How to plan mandap decor and Janmashtami-Ganesh costumes together this festive season."},
+  {title:"How to Choose the Right Drapery for Your Stage",img:img("blog3"),excerpt:"A quick guide to picking fabric, colour and size for school and event stage drapery."}
+];
+
+const TESTIMONIALS = [
+  {name:"Priya Deshmukh",role:"Parent, Devrukh",text:"Ordered a Krishna costume for my son's Janmashtami event — the fit and finishing was excellent. Delivered on time too!",rating:5},
+  {name:"Anil Sawant",role:"School Coordinator, Ratnagiri",text:"We buy freedom-fighter and mythological costumes every year from Gurukrupa Shop for our Annual Day. Always reliable.",rating:5},
+  {name:"Sneha Patil",role:"Customer, Sangmeshwar",text:"Beautiful drapery for our Navratri stage decoration. Great quality fabric and reasonable pricing.",rating:4}
+];
+
+const FAQS = [
+  {q:"Do you deliver outside Ratnagiri district?",a:"Yes, we deliver across Maharashtra. Enter your pincode on any product page to check estimated delivery time."},
+  {q:"Can I return a costume if it doesn't fit?",a:"Absolutely — we offer a 7-day easy return policy from the date of delivery, as long as the item is unused and in original packaging."},
+  {q:"Is Cash on Delivery available?",a:"Yes, COD is available on most pincodes along with online payment via UPI, cards and netbanking through Razorpay."},
+  {q:"Do you offer costume rentals?",a:"Select costumes are available on a rental basis for one-time school and cultural events — contact us on WhatsApp for rental pricing."},
+  {q:"How do I track my order?",a:"Once your order is placed, you'll receive WhatsApp updates at every stage, and you can also track it live from your account's order history."}
+];
+
+/* ---------- STATE (in-memory only, resets on page reload) ---------- */
+let state = {
+  cart: [],            // {id, qty, variant}
+  wishlist: [],        // ids
+  recentlyViewed: [],  // ids
+  reservedTimers: {},  // id -> timeout ref (stock auto-release demo)
+  currentSlide: 0,
+  currentModalProduct: null,
+  selectedVariant: {},
+  priceMax: 3000,
+  activeCategory: 'all',
+  user: null,
+  orders: [],
+  couponApplied: null,
+  otpDigits: '',
+};
+
+/* ---------- UTIL ---------- */
+function fmt(n){ return '₹' + n.toLocaleString('en-IN'); }
+function starsHtml(rating){
+  let full = Math.round(rating);
+  let html='';
+  for(let i=0;i<5;i++){ html += `<i class="fa-solid fa-star${i<full?'':' muted'}"></i>`; }
+  return html;
+}
+function findProduct(id){ return PRODUCTS.find(p=>p.id===id); }
+function showToast(msg,icon='fa-circle-check',err=false){
+  const wrap = document.getElementById('toastWrap');
+  const t = document.createElement('div');
+  t.className = 'toast'+(err?' err':'');
+  t.innerHTML = `<i class="fa-solid ${icon}"></i><span>${msg}</span>`;
+  wrap.appendChild(t);
+  requestAnimationFrame(()=>t.classList.add('show'));
+  setTimeout(()=>{ t.classList.remove('show'); setTimeout(()=>t.remove(),350); }, 3200);
+}
+function closeAllOverlays(){
+  document.getElementById('overlay').classList.remove('show');
+  document.getElementById('cartDrawer').classList.remove('show');
+  document.getElementById('wishDrawer').style.right='-440px';
+}
+function scrollToId(id){ goHome(); setTimeout(()=>{ const el=document.getElementById(id); if(el) el.scrollIntoView({behavior:'smooth'}); },50); }
+
+/* ---------- NAVIGATION BETWEEN VIEWS ---------- */
+function goHome(){
+  document.getElementById('homeView').classList.remove('hidden-view');
+  document.getElementById('shopView').classList.add('hidden-view');
+  document.getElementById('adminView').classList.add('hidden-view');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function openShop(cat){
+  document.getElementById('homeView').classList.add('hidden-view');
+  document.getElementById('adminView').classList.add('hidden-view');
+  document.getElementById('shopView').classList.remove('hidden-view');
+  state.activeCategory = cat;
+  document.getElementById('shopTitle').textContent = cat==='all' ? 'All Products' : cat;
+  document.getElementById('shopEyebrow').textContent = cat==='all' ? 'Browse Everything' : 'Category';
+  buildFilterChips();
+  renderShop();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function openAdmin(){
+  document.getElementById('homeView').classList.add('hidden-view');
+  document.getElementById('shopView').classList.add('hidden-view');
+  document.getElementById('adminView').classList.remove('hidden-view');
+  renderAdmin();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleMobileNav(){
+  showToast('Mobile menu — demo (full nav below on desktop)','fa-bars');
+}
+
+/* ---------- HERO SLIDER ---------- */
+const slides = document.querySelectorAll('.hero-slide');
+function renderDots(){
+  const dotsWrap = document.getElementById('heroDots');
+  dotsWrap.innerHTML = Array.from(slides).map((_,i)=>`<span onclick="goSlide(${i})" class="${i===state.currentSlide?'active':''}"></span>`).join('');
+}
+function goSlide(i){
+  slides[state.currentSlide].classList.remove('active');
+  state.currentSlide = i;
+  slides[state.currentSlide].classList.add('active');
+  renderDots();
+}
+function changeSlide(dir){
+  let n = (state.currentSlide + dir + slides.length) % slides.length;
+  goSlide(n);
+}
+renderDots();
+setInterval(()=>changeSlide(1), 5500);
+
+/* ---------- RENDER CATEGORIES ---------- */
+function renderCategories(){
+  document.getElementById('catGrid').innerHTML = CATEGORIES.map(c=>`
+    <div class="cat-card" onclick="openShop('${c.name}')">
+      <div class="ic"><i class="fa-solid ${c.icon}"></i></div>
+      <h4>${c.name}</h4>
+    </div>`).join('');
+}
+
+/* ---------- PRODUCT CARD ---------- */
+function stockNote(p){
+  if(p.stock===0) return `<div class="stock-note out">Out of Stock</div>`;
+  if(p.stock<=5) return `<div class="stock-note low">Only ${p.stock} left — order soon!</div>`;
+  return `<div class="stock-note ok">In Stock</div>`;
+}
+function productCard(p){
+  const off = p.old ? Math.round((1-p.price/p.old)*100) : null;
+  const isWished = state.wishlist.includes(p.id);
+  let tagHtml='';
+  if(p.tag==='low') tagHtml = `<span class="prod-tag low">Low Stock</span>`;
+  else if(p.tag==='new') tagHtml = `<span class="prod-tag new">New</span>`;
+  else if(p.tag==='best') tagHtml = `<span class="prod-tag">Best Seller</span>`;
+  return `
+  <div class="prod-card" data-id="${p.id}">
+    <div class="prod-img-wrap" onclick="openProduct(${p.id})">
+      <img src="${p.images[0]}" alt="${p.name}" loading="lazy">
+      ${tagHtml}
+      <div class="wish-toggle ${isWished?'active':''}" onclick="event.stopPropagation();toggleWishlist(${p.id})"><i class="fa-${isWished?'solid':'regular'} fa-heart"></i></div>
+      <div class="quick-add" onclick="event.stopPropagation();quickAdd(${p.id})">${p.stock===0?'Notify Me':'+ Quick Add to Cart'}</div>
+    </div>
+    <div class="prod-body">
+      <div class="prod-cat">${p.cat}</div>
+      <div class="prod-name" onclick="openProduct(${p.id})">${p.name}</div>
+      <div class="stars">${starsHtml(p.rating)} <span style="color:#a99;font-size:11px">(${p.reviews})</span></div>
+      <div class="prod-price">
+        <span class="now">${fmt(p.price)}</span>
+        ${p.old?`<span class="old">${fmt(p.old)}</span><span class="off">${off}% off</span>`:''}
+      </div>
+      ${stockNote(p)}
+    </div>
+  </div>`;
+}
+function renderBestSellers(){
+  const best = [...PRODUCTS].sort((a,b)=>b.reviews-a.reviews).slice(0,4);
+  document.getElementById('bestSellerGrid').innerHTML = best.map(productCard).join('');
+}
+function renderNewArrivals(){
+  const news = PRODUCTS.filter(p=>p.tag==='new').slice(0,4);
+  document.getElementById('newArrivalGrid').innerHTML = news.map(productCard).join('');
+}
+function renderRecentlyViewed(){
+  const sec = document.getElementById('recentlySection');
+  if(state.recentlyViewed.length===0){ sec.style.display='none'; return; }
+  sec.style.display='block';
+  document.getElementById('recentGrid').innerHTML = state.recentlyViewed.map(id=>productCard(findProduct(id))).join('');
+}
+
+/* ---------- SHOP / FILTER / SORT ---------- */
+function buildFilterChips(){
+  const chips = ['all', ...CATEGORIES.map(c=>c.name)];
+  document.getElementById('filterChips').innerHTML = chips.map(c=>`
+    <div class="chip ${state.activeCategory===c?'active':''}" onclick="filterByCat('${c}')">${c==='all'?'All':c}</div>`).join('');
+}
+function filterByCat(c){
+  state.activeCategory = c;
+  document.getElementById('shopTitle').textContent = c==='all'?'All Products':c;
+  buildFilterChips();
+  renderShop();
+}
+function updatePriceFilter(v){
+  state.priceMax = parseInt(v);
+  document.getElementById('priceVal').textContent = v;
+  renderShop();
+}
+function renderShop(){
+  let list = PRODUCTS.filter(p => (state.activeCategory==='all' || p.cat===state.activeCategory) && p.price<=state.priceMax);
+  const sort = document.getElementById('sortSelect').value;
+  if(sort==='low') list.sort((a,b)=>a.price-b.price);
+  else if(sort==='high') list.sort((a,b)=>b.price-a.price);
+  else if(sort==='rating') list.sort((a,b)=>b.rating-a.rating);
+  else if(sort==='new') list = list.filter(p=>p.tag==='new').concat(list.filter(p=>p.tag!=='new'));
+  else list.sort((a,b)=>b.reviews-a.reviews);
+  document.getElementById('resultsCount').textContent = `${list.length} product${list.length!==1?'s':''} found`;
+  document.getElementById('shopGrid').innerHTML = list.length ? list.map(productCard).join('') : `<p style="grid-column:1/-1;color:var(--ink-soft);text-align:center;padding:40px 0">No products match these filters. Try adjusting the price range.</p>`;
+}
+
+/* ---------- SEARCH / AUTOSUGGEST (basic NLP-style keyword matching) ---------- */
+function handleSearchInput(val){
+  if(!val.trim()){ document.getElementById('autosuggest').classList.remove('show'); return; }
+  const q = val.toLowerCase();
+  // naive NLP: pull out numbers (age/budget) and keywords
+  const ageMatch = q.match(/(\d+)\s*(year|yr)/);
+  const budgetMatch = q.match(/under\s*₹?(\d+)|below\s*₹?(\d+)/);
+  let results = PRODUCTS.filter(p => p.name.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q));
+  if(results.length===0 && (ageMatch || budgetMatch || q.split(' ').length>1)){
+    results = PRODUCTS.filter(p=>{
+      let match = true;
+      if(budgetMatch){ const b = parseInt(budgetMatch[1]||budgetMatch[2]); match = match && p.price<=b; }
+      const words = q.split(' ').filter(w=>w.length>2 && !['for','the','and','under','below','year','years','old'].includes(w));
+      if(words.length){ match = match && words.some(w=>p.name.toLowerCase().includes(w)||p.cat.toLowerCase().includes(w)||p.desc.toLowerCase().includes(w)); }
+      return match;
+    });
+  }
+  results = results.slice(0,6);
+  showSuggest(results, val);
+}
+function showSuggest(results, q){
+  const box = document.getElementById('autosuggest');
+  if(!results || results.length===0){ box.innerHTML = `<div class="sug" style="color:var(--ink-soft)">No matches — try "krishna", "curtains", "under 500"...</div>`; }
+  else{
+    box.innerHTML = results.map(p=>`
+      <div class="sug" onclick="openProduct(${p.id});document.getElementById('autosuggest').classList.remove('show')">
+        <img src="${p.images[0]}" alt=""><div><b style="display:block;font-size:12.5px">${p.name}</b><span style="color:var(--maroon);font-size:11.5px;font-weight:600">${fmt(p.price)}</span></div>
+      </div>`).join('');
+  }
+  box.classList.add('show');
+}
+document.addEventListener('click', (e)=>{
+  if(!e.target.closest('.search-box')) document.getElementById('autosuggest').classList.remove('show');
+});
+
+/* ---------- PRODUCT DETAIL MODAL ---------- */
+function openProduct(id){
+  const p = findProduct(id);
+  state.currentModalProduct = id;
+  state.selectedVariant = {};
+  if(p.variants){ for(const k in p.variants){ state.selectedVariant[k] = p.variants[k][0]; } }
+  // track recently viewed
+  state.recentlyViewed = [id, ...state.recentlyViewed.filter(x=>x!==id)].slice(0,8);
+  renderRecentlyViewed();
+  renderProductModal(0);
+  openModal('productModal');
+}
+function renderProductModal(activeImgIdx){
+  const p = findProduct(state.currentModalProduct);
+  const off = p.old ? Math.round((1-p.price/p.old)*100) : null;
+  const rel = PRODUCTS.filter(x=>x.cat===p.cat && x.id!==p.id).slice(0,4);
+  let variantHtml = '';
+  if(p.variants){
+    for(const k in p.variants){
+      variantHtml += `<div class="variant-group"><label>${k}</label><div class="variant-opts">
+        ${p.variants[k].map(v=>`<div class="opt ${state.selectedVariant[k]===v?'active':''}" onclick="selectVariant('${k}','${v}')">${v}</div>`).join('')}
+      </div></div>`;
+    }
+  }
+  document.getElementById('productModalContent').innerHTML = `
+    <div class="pd-grid">
+      <div class="pd-gallery">
+        <div class="pd-main-img"><img id="pdMainImg" src="${p.images[activeImgIdx]}" alt="${p.name}"></div>
+        <div class="pd-thumbs">${p.images.map((im,i)=>`<img src="${im}" class="${i===activeImgIdx?'active':''}" onclick="renderProductModal(${i})">`).join('')}</div>
+      </div>
+      <div class="pd-info">
+        <div class="prod-cat">${p.cat}</div>
+        <h2>${p.name}</h2>
+        <div class="stars">${starsHtml(p.rating)} <span class="count">${p.rating} · ${p.reviews} reviews</span></div>
+        <div class="pd-price-row"><span class="now">${fmt(p.price)}</span>${p.old?`<span class="old">${fmt(p.old)}</span><span class="off">${off}% off</span>`:''}</div>
+        <p class="pd-desc">${p.desc} <br><br><i class="fa-solid fa-shirt" style="color:var(--saffron)"></i> Care: Dry clean recommended. Store in a cool, dry place.</p>
+        ${variantHtml}
+        <div class="pd-stock">${p.stock===0?'<span style="color:#999">Out of Stock</span>':p.stock<=5?`<span style="color:var(--maroon)"><i class="fa-solid fa-fire"></i> Only ${p.stock} left — high demand!</span>`:'<span style="color:#1b8a4a"><i class="fa-solid fa-circle-check"></i> In Stock, ready to ship</span>'}</div>
+        <div class="pd-qty">
+          <div class="qty-ctrl"><button onclick="changeModalQty(-1)">−</button><span id="pdQty">1</span><button onclick="changeModalQty(1)">+</button></div>
+          <span style="font-size:11.5px;color:var(--ink-soft)">Max ${p.stock} per order</span>
+        </div>
+        <div class="pd-actions">
+          <button class="btn btn-outline" style="flex:1" onclick="addToCartFromModal()" ${p.stock===0?'disabled':''}><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+          <button class="btn btn-primary" style="flex:1" onclick="buyNow()" ${p.stock===0?'disabled':''}><i class="fa-solid fa-bolt"></i> Buy Now</button>
+        </div>
+        <div class="pincode-row">
+          <input id="pincodeInput" placeholder="Enter pincode to check delivery" maxlength="6">
+          <button class="btn btn-outline" onclick="checkPincode()">Check</button>
+        </div>
+        <div class="pincode-msg" id="pincodeMsg"></div>
+      </div>
+    </div>
+    <div class="related-strip">
+      <h4>Frequently Bought Together / Related Products</h4>
+      <div class="rel-grid">
+        ${rel.map(r=>`<div class="rel-card" onclick="openProduct(${r.id})"><img src="${r.images[0]}"><p>${r.name}</p><span class="price">${fmt(r.price)}</span></div>`).join('') || '<p style="font-size:12px;color:var(--ink-soft)">No related products found.</p>'}
+      </div>
+    </div>`;
+}
+let modalQty = 1;
+function changeModalQty(d){
+  const p = findProduct(state.currentModalProduct);
+  modalQty = Math.max(1, Math.min(p.stock, modalQty+d));
+  document.getElementById('pdQty').textContent = modalQty;
+}
+function selectVariant(k,v){ state.selectedVariant[k]=v; renderProductModal(0); }
+function checkPincode(){
+  const v = document.getElementById('pincodeInput').value.trim();
+  const msg = document.getElementById('pincodeMsg');
+  if(!/^\d{6}$/.test(v)){ msg.textContent='Please enter a valid 6-digit pincode.'; msg.style.color='#c0405a'; return; }
+  // demo logic: Ratnagiri-area pincodes (415xxx) get faster delivery
+  if(v.startsWith('415')){ msg.textContent='✓ Delivery available — usually within 1-2 days in Ratnagiri district.'; msg.style.color='#1b8a4a'; }
+  else{ msg.textContent='✓ Delivery available — estimated 4-6 days to your location.'; msg.style.color='#1b8a4a'; }
+}
+
+/* ---------- CART LOGIC (with stock reservation demo) ---------- */
+function cartQtyFor(id){
+  const item = state.cart.find(c=>c.id===id);
+  return item ? item.qty : 0;
+}
+function addToCart(id, qty, variantLabel){
+  const p = findProduct(id);
+  const already = cartQtyFor(id);
+  if(already+qty > p.stock){
+    showToast(`Only ${p.stock} unit(s) available — insufficient quantity!`, 'fa-triangle-exclamation', true);
+    return false;
+  }
+  const existing = state.cart.find(c=>c.id===id);
+  if(existing) existing.qty += qty;
+  else state.cart.push({id, qty, variant: variantLabel||''});
+  // simulate stock reservation: temporarily reduce displayed stock
+  p.stock -= qty;
+  updateCartBadge();
+  showToast(`${p.name} added to cart!`, 'fa-cart-plus');
+  scheduleReservationRelease(id, qty);
+  return true;
+}
+function scheduleReservationRelease(id, qty){
+  // Auto-release reserved stock back to inventory if "payment" isn't completed within 15s (demo timescale for 10-15 min real rule)
+  clearTimeout(state.reservedTimers[id]);
+  state.reservedTimers[id] = setTimeout(()=>{
+    const inCart = state.cart.find(c=>c.id===id);
+    // only release if item is still sitting unpurchased in cart (order not placed)
+    if(inCart){
+      const p = findProduct(id);
+      p.stock += inCart.qty;
+      state.cart = state.cart.filter(c=>c.id!==id);
+      updateCartBadge(); renderCartDrawer(); renderShop();
+      showToast(`Reservation expired — "${p.name}" released back to stock.`, 'fa-clock', true);
+    }
+  }, 90000); // 90s demo timer representing the 10-15 min real-world window
+}
+function quickAdd(id){
+  const p = findProduct(id);
+  if(p.stock===0){ showToast('This item is currently out of stock.', 'fa-ban', true); return; }
+  addToCart(id, 1, '');
+  renderShop(); renderBestSellers(); renderNewArrivals();
+}
+function addToCartFromModal(){
+  const p = findProduct(state.currentModalProduct);
+  const variantLabel = Object.entries(state.selectedVariant).map(([k,v])=>`${k}: ${v}`).join(', ');
+  const ok = addToCart(p.id, modalQty, variantLabel);
+  if(ok){ modalQty=1; renderProductModal(0); renderShop(); renderBestSellers(); renderNewArrivals(); }
+}
+function buyNow(){
+  addToCartFromModal();
+  closeModal('productModal');
+  openCart();
+}
+function updateCartBadge(){
+  const count = state.cart.reduce((s,c)=>s+c.qty,0);
+  document.getElementById('cartBadge').textContent = count;
+}
+function changeCartQty(id, d){
+  const item = state.cart.find(c=>c.id===id);
+  const p = findProduct(id);
+  if(d>0 && p.stock<=0){ showToast('No more stock available.', 'fa-ban', true); return; }
+  item.qty += d;
+  p.stock -= d;
+  if(item.qty<=0){ p.stock += item.qty*-1===0?0:0; removeFromCart(id); return; }
+  updateCartBadge(); renderCartDrawer(); renderShop();
+}
+function removeFromCart(id){
+  const item = state.cart.find(c=>c.id===id);
+  if(item){ findProduct(id).stock += item.qty; }
+  state.cart = state.cart.filter(c=>c.id!==id);
+  clearTimeout(state.reservedTimers[id]);
+  updateCartBadge(); renderCartDrawer(); renderShop();
+}
+function cartSubtotal(){
+  return state.cart.reduce((s,c)=>s+findProduct(c.id).price*c.qty,0);
+}
+function renderCartDrawer(){
+  const body = document.getElementById('cartBody');
+  const foot = document.getElementById('cartFoot');
+  if(state.cart.length===0){
+    body.innerHTML = `<div class="empty-cart"><i class="fa-solid fa-bag-shopping"></i><p>Your cart is empty.<br>Add some festive picks!</p></div>`;
+    foot.innerHTML='';
+    return;
+  }
+  body.innerHTML = state.cart.map(c=>{
+    const p = findProduct(c.id);
+    return `<div class="cart-item">
+      <img src="${p.images[0]}">
+      <div class="ci-info">
+        <h5>${p.name}</h5>
+        <span>${c.variant||'Standard'}</span>
+        <div class="qty-ctrl">
+          <button onclick="changeCartQty(${c.id},-1)">−</button><span>${c.qty}</span><button onclick="changeCartQty(${c.id},1)">+</button>
+          <span class="ci-remove" onclick="removeFromCart(${c.id})">Remove</span>
+        </div>
+      </div>
+      <div class="ci-price">${fmt(p.price*c.qty)}</div>
+    </div>`;
+  }).join('');
+
+  const subtotal = cartSubtotal();
+  const shipping = subtotal>=1000 ? 0 : 79;
+  let discount = 0;
+  if(state.couponApplied==='GANESH20') discount = Math.round(subtotal*0.2);
+  else if(state.couponApplied==='WELCOME50') discount = 50;
+  const total = subtotal - discount + shipping;
+  const progress = Math.min(100, (subtotal/1000)*100);
+
+  foot.innerHTML = `
+    <div class="free-ship-bar">
+      <div class="track"><div class="fill" style="width:${progress}%"></div></div>
+      <p>${subtotal>=1000 ? '🎉 You unlocked FREE delivery!' : `Add ${fmt(1000-subtotal)} more for FREE delivery`}</p>
+    </div>
+    <div class="coupon-row">
+      <input id="couponInput" placeholder="Coupon code (try GANESH20)" value="${state.couponApplied||''}">
+      <button class="btn btn-outline" onclick="applyCoupon()">Apply</button>
+    </div>
+    <div id="couponMsgBox"></div>
+    <div class="subtot-row"><span>Subtotal</span><span>${fmt(subtotal)}</span></div>
+    ${discount?`<div class="subtot-row"><span>Coupon Discount</span><span style="color:#1b8a4a">−${fmt(discount)}</span></div>`:''}
+    <div class="subtot-row"><span>Shipping</span><span>${shipping===0?'FREE':fmt(shipping)}</span></div>
+    <div class="subtot-row total"><span>Total</span><span>${fmt(total)}</span></div>
+    <button class="btn btn-primary btn-block" onclick="openCheckout()"><i class="fa-solid fa-lock"></i> Proceed to Checkout</button>
+  `;
+}
+function applyCoupon(){
+  const code = document.getElementById('couponInput').value.trim().toUpperCase();
+  const validCodes = ['GANESH20','WELCOME50'];
+  const box = document.getElementById('couponMsgBox');
+  if(validCodes.includes(code)){
+    state.couponApplied = code;
+    box.innerHTML = `<div class="coupon-msg ok"><i class="fa-solid fa-circle-check"></i> Coupon "${code}" applied!</div>`;
+  } else {
+    state.couponApplied = null;
+    box.innerHTML = `<div class="coupon-msg bad"><i class="fa-solid fa-circle-xmark"></i> Invalid or expired coupon code.</div>`;
+  }
+  renderCartDrawer();
+}
+function openCart(){
+  document.getElementById('overlay').classList.add('show');
+  document.getElementById('cartDrawer').classList.add('show');
+  renderCartDrawer();
+}
+function closeCart(){
+  document.getElementById('overlay').classList.remove('show');
+  document.getElementById('cartDrawer').classList.remove('show');
+}
+
+/* ---------- WISHLIST ---------- */
+function toggleWishlist(id){
+  if(state.wishlist.includes(id)){ state.wishlist = state.wishlist.filter(x=>x!==id); showToast('Removed from wishlist','fa-heart-crack'); }
+  else{ state.wishlist.push(id); showToast('Added to wishlist!','fa-heart'); }
+  document.getElementById('wishBadge').textContent = state.wishlist.length;
+  renderShop(); renderBestSellers(); renderNewArrivals(); renderRecentlyViewed();
+}
+function renderWishDrawer(){
+  const body = document.getElementById('wishBody');
+  if(state.wishlist.length===0){ body.innerHTML = `<div class="empty-cart"><i class="fa-regular fa-heart"></i><p>Your wishlist is empty.</p></div>`; return; }
+  body.innerHTML = state.wishlist.map(id=>{
+    const p = findProduct(id);
+    return `<div class="cart-item">
+      <img src="${p.images[0]}">
+      <div class="ci-info"><h5>${p.name}</h5><span>${fmt(p.price)}</span>
+      <div class="qty-ctrl"><button class="btn btn-outline" style="padding:6px 12px;font-size:11px" onclick="addToCart(${p.id},1,'');closeWishlist();openCart();">Move to Cart</button><span class="ci-remove" onclick="toggleWishlist(${p.id});renderWishDrawer()">Remove</span></div></div>
+    </div>`;
+  }).join('');
+}
+function openWishlist(){
+  document.getElementById('overlay').classList.add('show');
+  document.getElementById('wishDrawer').style.right='0';
+  renderWishDrawer();
+}
+function closeWishlist(){
+  document.getElementById('overlay').classList.remove('show');
+  document.getElementById('wishDrawer').style.right='-440px';
+}
+
+/* ---------- MODALS GENERIC ---------- */
+function openModal(id){ document.getElementById(id).classList.add('show'); }
+function closeModal(id){ document.getElementById(id).classList.remove('show'); }
+
+/* ---------- AUTH (OTP demo) ---------- */
+function openAuth(){
+  if(state.user){
+    document.getElementById('authContent').innerHTML = `
+      <div class="mark" style="margin:0 auto 14px"><svg viewBox="0 0 46 46"><ellipse cx="23" cy="34" rx="18" ry="7" fill="#C9A227"/><ellipse cx="23" cy="32" rx="14" ry="5" fill="#7A1F2B"/><path d="M23 26 C19 20, 21 14, 23 10 C25 14, 27 20, 23 26 Z" fill="#E8863B"/></svg></div>
+      <h3>Welcome back, ${state.user.name}!</h3>
+      <p>+91 ${state.user.phone}</p>
+      <div style="text-align:left;background:var(--cream-2);border-radius:12px;padding:16px;margin-bottom:16px">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px"><span>Loyalty Points</span><b>${state.user.points} pts</b></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px"><span>Orders Placed</span><b>${state.orders.length}</b></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px"><span>Referral Code</span><b>${state.user.refCode}</b></div>
+      </div>
+      ${state.orders.length? `<button class="btn btn-outline btn-block" style="margin-bottom:10px" onclick="closeModal('authModal');openTrack(state.orders[state.orders.length-1].id)">View Last Order</button>`:''}
+      <button class="btn btn-outline btn-block" onclick="logout()">Logout</button>
+    `;
+  } else {
+    document.getElementById('authContent').innerHTML = `
+      <div class="mark" style="margin:0 auto 14px"><svg viewBox="0 0 46 46"><ellipse cx="23" cy="34" rx="18" ry="7" fill="#C9A227"/><ellipse cx="23" cy="32" rx="14" ry="5" fill="#7A1F2B"/><path d="M23 26 C19 20, 21 14, 23 10 C25 14, 27 20, 23 26 Z" fill="#E8863B"/></svg></div>
+      <h3>Login / Sign Up</h3>
+      <p>Enter your mobile number to receive an OTP</p>
+      <div class="form-field" style="text-align:left"><input id="authPhone" maxlength="10" placeholder="10-digit mobile number"></div>
+      <button class="btn btn-primary btn-block" onclick="sendOtp()"><i class="fa-solid fa-paper-plane"></i> Send OTP</button>
+      <p class="hint">This is a demo — OTP will always be 1234</p>
+    `;
+  }
+  openModal('authModal');
+}
+function sendOtp(){
+  const phone = document.getElementById('authPhone').value.trim();
+  if(!/^\d{10}$/.test(phone)){ showToast('Enter a valid 10-digit number', 'fa-triangle-exclamation', true); return; }
+  document.getElementById('authContent').innerHTML = `
+    <h3>Verify OTP</h3>
+    <p>Sent to +91 ${phone}</p>
+    <div class="otp-boxes">
+      ${[0,1,2,3].map(i=>`<input maxlength="1" oninput="handleOtpDigit(this,${i})" id="otp${i}">`).join('')}
+    </div>
+    <button class="btn btn-primary btn-block" onclick="verifyOtp('${phone}')">Verify & Continue</button>
+    <p class="hint">Demo OTP: 1234</p>
+  `;
+  document.getElementById('otp0').focus();
+}
+function handleOtpDigit(el, i){
+  if(el.value && i<3) document.getElementById('otp'+(i+1)).focus();
+}
+function verifyOtp(phone){
+  const val = [0,1,2,3].map(i=>document.getElementById('otp'+i).value).join('');
+  if(val!=='1234'){ showToast('Incorrect OTP. Try 1234 for this demo.', 'fa-triangle-exclamation', true); return; }
+  state.user = {name:'Guest User', phone, points: 120, refCode:'GURU'+phone.slice(-4)};
+  showToast('Logged in successfully!','fa-circle-check');
+  openAuth();
+}
+function logout(){ state.user=null; closeModal('authModal'); showToast('Logged out','fa-right-from-bracket'); }
+
+/* ---------- CHECKOUT FLOW ---------- */
+function openCheckout(){
+  if(state.cart.length===0){ showToast('Your cart is empty', 'fa-ban', true); return; }
+  closeCart();
+  const subtotal = cartSubtotal();
+  const shipping = subtotal>=1000?0:79;
+  let discount=0;
+  if(state.couponApplied==='GANESH20') discount = Math.round(subtotal*0.2);
+  else if(state.couponApplied==='WELCOME50') discount = 50;
+  const total = subtotal-discount+shipping;
+  document.getElementById('checkoutContent').innerHTML = `
+    <h3 style="margin-bottom:6px">Checkout</h3>
+    <p style="font-size:12.5px;color:var(--ink-soft);margin-bottom:20px">Total payable: <b style="color:var(--maroon)">${fmt(total)}</b></p>
+    <div class="form-field"><label>Full Name</label><input id="coName" placeholder="Your full name" value="${state.user?state.user.name:''}"></div>
+    <div class="form-field"><label>Mobile Number</label><input id="coPhone" placeholder="10-digit mobile" value="${state.user?state.user.phone:''}"></div>
+    <div class="form-field"><label>Delivery Address</label><textarea id="coAddr" rows="2" placeholder="House no, street, village/town"></textarea></div>
+    <div class="form-field"><label>Pincode</label><input id="coPin" placeholder="6-digit pincode"></div>
+    <div class="form-field">
+      <label>Payment Method</label>
+      <select id="coPayment">
+        <option value="razorpay">Razorpay — UPI / Card / Netbanking</option>
+        <option value="cod">Cash on Delivery (COD)</option>
+      </select>
+    </div>
+    <button class="btn btn-primary btn-block" onclick="placeOrder(${total})"><i class="fa-solid fa-bag-shopping"></i> Place Order — ${fmt(total)}</button>
+  `;
+  openModal('checkoutModal');
+}
+function placeOrder(total){
+  const name = document.getElementById('coName').value.trim();
+  const phone = document.getElementById('coPhone').value.trim();
+  const addr = document.getElementById('coAddr').value.trim();
+  const pin = document.getElementById('coPin').value.trim();
+  if(!name||!phone||!addr||!pin){ showToast('Please fill all delivery details', 'fa-triangle-exclamation', true); return; }
+  const payment = document.getElementById('coPayment').value;
+  const orderId = 'GK' + Math.floor(100000+Math.random()*899999);
+  const order = {
+    id: orderId, items: [...state.cart], total, payment, status: 0, // 0=placed
+    placedAt: new Date(), name, phone
+  };
+  state.orders.push(order);
+  // clear cart + reservation timers (purchase completed, no auto-release needed)
+  state.cart.forEach(c=>clearTimeout(state.reservedTimers[c.id]));
+  state.cart = [];
+  state.couponApplied = null;
+  updateCartBadge();
+  closeModal('checkoutModal');
+  showToast(payment==='cod' ? 'Order placed! Pay on delivery.' : 'Payment successful via Razorpay!', 'fa-circle-check');
+  simulateWhatsapp('Order Placed', `Thank you for shopping with Gurukrupa Shop. Your order ${orderId} has been placed successfully.`);
+  setTimeout(()=>openTrack(orderId), 600);
+  renderAdmin();
+}
+function simulateWhatsapp(stage, msg){
+  showToast(`WhatsApp (${stage}): "${msg.slice(0,40)}..."`, 'fa-brands fa-whatsapp'.split(' ')[1]?'fa-comment':'fa-comment');
+}
+
+/* ---------- ORDER TRACKING ---------- */
+const STAGES = ['Order Placed','Confirmed','Packed','Shipped','Out for Delivery','Delivered'];
+function openTrack(orderId){
+  const order = state.orders.find(o=>o.id===orderId);
+  if(!order) return;
+  renderTrack(order);
+  openModal('trackModal');
+}
+function renderTrack(order){
+  const pct = (order.status/(STAGES.length-1))*100;
+  document.getElementById('trackContent').innerHTML = `
+    <h3 style="margin-bottom:4px">Order ${order.id}</h3>
+    <p style="font-size:12.5px;color:var(--ink-soft);margin-bottom:10px">Placed on ${order.placedAt.toLocaleDateString('en-IN')} · Payment: ${order.payment==='cod'?'Cash on Delivery':'Razorpay'}</p>
+    <div class="track-steps">
+      <div class="prog" style="width:${pct}%"></div>
+      ${STAGES.map((s,i)=>`<div class="tstep ${i<=order.status?'done':''}"><div class="dot"><i class="fa-solid ${i<=order.status?'fa-check':'fa-circle'}"></i></div><p>${s}</p></div>`).join('')}
+    </div>
+    <div style="background:var(--cream-2);border-radius:12px;padding:16px;margin-bottom:16px">
+      ${order.items.map(c=>{const p=findProduct(c.id);return `<div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:6px"><span>${p.name} × ${c.qty}</span><b>${fmt(p.price*c.qty)}</b></div>`}).join('')}
+      <div style="display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;margin-top:8px;border-top:1px solid #e7d7b8;padding-top:8px"><span>Total</span><span>${fmt(order.total)}</span></div>
+    </div>
+    <div style="display:flex;gap:10px">
+      ${order.status<STAGES.length-1 ? `<button class="btn btn-outline" style="flex:1" onclick="advanceOrder('${order.id}')"><i class="fa-solid fa-forward"></i> Simulate Next Stage</button>` : `<button class="btn btn-outline" style="flex:1" disabled><i class="fa-solid fa-check"></i> Delivered</button>`}
+      <button class="btn btn-primary" style="flex:1" onclick="downloadInvoice('${order.id}')"><i class="fa-solid fa-file-invoice"></i> Download Invoice</button>
+    </div>
+    ${order.status===STAGES.length-1?`<button class="btn btn-outline btn-block" style="margin-top:10px" onclick="showToast('Return request submitted — approved instantly for this demo!','fa-rotate-left')"><i class="fa-solid fa-rotate-left"></i> Request Return (7-day policy)</button>`:''}
+  `;
+}
+function advanceOrder(orderId){
+  const order = state.orders.find(o=>o.id===orderId);
+  order.status = Math.min(STAGES.length-1, order.status+1);
+  const msgs = {
+    3: 'Your order has been shipped and will arrive within 7 days.',
+    5: 'Your order has been delivered. Thank you for shopping with us.'
+  };
+  if(msgs[order.status]) simulateWhatsapp(STAGES[order.status], msgs[order.status]);
+  renderTrack(order);
+  renderAdmin();
+}
+function downloadInvoice(orderId){
+  const order = state.orders.find(o=>o.id===orderId);
+  const lines = order.items.map(c=>{const p=findProduct(c.id);return `${p.name} x${c.qty} - ${fmt(p.price*c.qty)}`}).join('\\n');
+  const content = `GURUKRUPA SHOP - INVOICE\\nOrder ID: ${order.id}\\nCustomer: ${order.name} (${order.phone})\\nDate: ${order.placedAt.toLocaleString('en-IN')}\\n\\n${lines}\\n\\nTOTAL: ${fmt(order.total)}\\nPayment: ${order.payment==='cod'?'Cash on Delivery':'Razorpay'}\\n\\nThank you for shopping with Gurukrupa Shop, Devrukh, Ratnagiri.`;
+  const blob = new Blob([content], {type:'text/plain'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `Invoice_${order.id}.txt`;
+  a.click();
+  showToast('Invoice downloaded','fa-download');
+}
+
+/* ---------- AI CHAT ASSISTANT (rule-based demo) ---------- */
+function toggleChat(){ document.getElementById('chatPanel').classList.toggle('show'); }
+function chatQuick(q){ document.getElementById('chatInput').value=q; sendChat(); }
+function sendChat(){
+  const input = document.getElementById('chatInput');
+  const q = input.value.trim();
+  if(!q) return;
+  addChatMsg(q,'user');
+  input.value='';
+  setTimeout(()=>{ const {text, products} = generateAiReply(q); addChatMsg(text,'bot',products); }, 500);
+}
+function addChatMsg(text, who, products){
+  const body = document.getElementById('chatBody');
+  const div = document.createElement('div');
+  div.className = 'msg '+who;
+  div.textContent = text;
+  body.appendChild(div);
+  if(products && products.length){
+    const pwrap = document.createElement('div');
+    pwrap.className='msg bot';
+    pwrap.innerHTML = products.map(p=>`<div style="display:flex;gap:8px;align-items:center;margin-bottom:6px;cursor:pointer" onclick="closeModal('productModal');toggleChat();openProduct(${p.id})">
+      <img src="${p.images[0]}" style="width:34px;height:34px;border-radius:8px;object-fit:cover"><div><b style="font-size:11.5px;display:block">${p.name}</b><span style="font-size:11px;color:var(--maroon);font-weight:700">${fmt(p.price)}</span></div>
+    </div>`).join('');
+    body.appendChild(pwrap);
+  }
+  body.scrollTop = body.scrollHeight;
+}
+function generateAiReply(q){
+  const lc = q.toLowerCase();
+  const budgetMatch = lc.match(/under\s*₹?(\d+)|below\s*₹?(\d+)/);
+  let matches = [];
+  if(budgetMatch){
+    const b = parseInt(budgetMatch[1]||budgetMatch[2]);
+    matches = PRODUCTS.filter(p=>p.price<=b).sort((a,b)=>b.rating-a.rating).slice(0,3);
+    return {text:`Here are great options under ₹${b}:`, products: matches};
+  }
+  if(lc.includes('school') || lc.includes('annual day')){
+    matches = PRODUCTS.filter(p=>p.cat==='School Event Costumes').slice(0,3);
+    return {text:'Perfect for school annual day — here are top picks:', products: matches};
+  }
+  if(lc.includes('krishna')){
+    matches = PRODUCTS.filter(p=>p.name.toLowerCase().includes('krishna'));
+    return {text:'We have these Krishna costumes available:', products: matches};
+  }
+  if(lc.includes('red')){
+    matches = PRODUCTS.filter(p=>p.cat==='Fancy Dress Costumes').slice(0,3);
+    return {text:"We don't have a color filter set up in this demo, but here are relevant fancy dress costumes:", products: matches};
+  }
+  if(lc.includes('drape') || lc.includes('curtain')){
+    matches = PRODUCTS.filter(p=>p.cat==='Drapery Items').slice(0,3);
+    return {text:'Here are our drapery options:', products: matches};
+  }
+  if(lc.includes('festival') || lc.includes('ganesh') || lc.includes('navratri') || lc.includes('diwali')){
+    matches = PRODUCTS.filter(p=>p.cat==='Festival Accessories').slice(0,3);
+    return {text:'Our festival accessories collection:', products: matches};
+  }
+  matches = [...PRODUCTS].sort((a,b)=>b.rating-a.rating).slice(0,3);
+  return {text:"I found some highly-rated products that might interest you:", products: matches};
+}
+
+/* ---------- CONTACT FORM ---------- */
+function submitContact(e){
+  e.preventDefault();
+  showToast('Thanks! We will get back to you shortly.', 'fa-paper-plane');
+  e.target.reset();
+}
+
+/* ---------- FAQ ACCORDION ---------- */
+function renderFaq(){
+  document.getElementById('faqList').innerHTML = FAQS.map((f,i)=>`
+    <div class="faq-item" id="faq${i}">
+      <div class="faq-q" onclick="toggleFaq(${i})"><span>${f.q}</span><i class="fa-solid fa-plus"></i></div>
+      <div class="faq-a">${f.a}</div>
+    </div>`).join('');
+}
+function toggleFaq(i){
+  const el = document.getElementById('faq'+i);
+  const a = el.querySelector('.faq-a');
+  const isOpen = el.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(x=>{x.classList.remove('open'); x.querySelector('.faq-a').style.maxHeight=null;});
+  if(!isOpen){ el.classList.add('open'); a.style.maxHeight = a.scrollHeight+40+'px'; }
+}
+
+/* ---------- TESTIMONIALS & BLOG ---------- */
+function renderTestimonials(){
+  document.getElementById('testiGrid').innerHTML = TESTIMONIALS.map(t=>`
+    <div class="testi-card">
+      <div class="stars">${starsHtml(t.rating)}</div>
+      <p>"${t.text}"</p>
+      <div class="testi-user"><div class="av">${t.name[0]}</div><div><b>${t.name}</b><span>${t.role}</span></div></div>
+    </div>`).join('');
+}
+function renderBlog(){
+  document.getElementById('blogGrid').innerHTML = BLOG_POSTS.map(b=>`
+    <div class="prod-card" onclick="showToast('Blog post preview — full article coming soon','fa-newspaper')" style="cursor:pointer">
+      <div class="prod-img-wrap" style="height:170px"><img src="${b.img}" alt="${b.title}"></div>
+      <div class="prod-body"><h4 style="font-size:14.5px;color:var(--ink);margin-bottom:6px;font-weight:600">${b.title}</h4><p style="font-size:12px;color:var(--ink-soft);line-height:1.5">${b.excerpt}</p></div>
+    </div>`).join('');
+}
+
+/* ---------- FLASH SALE COUNTDOWN ---------- */
+function startCountdown(){
+  let target = new Date().getTime() + (5*3600 + 42*60 + 10)*1000; // demo: ~5h42m from load
+  setInterval(()=>{
+    const now = new Date().getTime();
+    let diff = Math.max(0, target-now);
+    const h = Math.floor(diff/3600000); diff -= h*3600000;
+    const m = Math.floor(diff/60000); diff -= m*60000;
+    const s = Math.floor(diff/1000);
+    document.getElementById('cdH').textContent = String(h).padStart(2,'0');
+    document.getElementById('cdM').textContent = String(m).padStart(2,'0');
+    document.getElementById('cdS').textContent = String(s).padStart(2,'0');
+  }, 1000);
+}
+
+/* ---------- ADMIN PANEL ---------- */
+function adminTab(tab, btn){
+  document.querySelectorAll('.admin-tabs button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  ['dash','products','orders','coupons'].forEach(t=>{
+    document.getElementById('admin'+t.charAt(0).toUpperCase()+t.slice(1)).classList.toggle('hidden-view', t!==tab);
+  });
+}
+function renderAdmin(){
+  const revenue = state.orders.reduce((s,o)=>s+o.total,0);
+  document.getElementById('statRevenue').textContent = fmt(revenue);
+  document.getElementById('statOrders').textContent = state.orders.length;
+  document.getElementById('statLow').textContent = PRODUCTS.filter(p=>p.stock>0&&p.stock<=5).length;
+
+  const top = [...PRODUCTS].sort((a,b)=>b.reviews-a.reviews).slice(0,5);
+  document.getElementById('topSellingTable').querySelector('tbody').innerHTML = top.map(p=>`
+    <tr><td>${p.name}</td><td>${p.cat}</td><td>${p.reviews}</td><td>${fmt(p.reviews*p.price)}</td></tr>`).join('');
+
+  document.getElementById('adminProdTable').innerHTML = PRODUCTS.map(p=>`
+    <tr><td>${p.name}</td><td>${p.cat}</td><td>${fmt(p.price)}</td><td>${p.stock}</td>
+    <td>${p.stock===0?'<span class="pill low">Out of Stock</span>':p.stock<=5?'<span class="pill low">Low Stock</span>':'<span class="pill ok">In Stock</span>'}</td>
+    <td><i class="fa-solid fa-pen" style="cursor:pointer;color:var(--maroon)" onclick="showToast('Edit product form — demo only','fa-pen')"></i></td></tr>`).join('');
+
+  const ordersTable = document.getElementById('adminOrdersTable');
+  const noOrdersMsg = document.getElementById('noOrdersMsg');
+  if(state.orders.length===0){ ordersTable.innerHTML=''; noOrdersMsg.style.display='block'; }
+  else {
+    noOrdersMsg.style.display='none';
+    ordersTable.innerHTML = state.orders.map(o=>`
+      <tr><td>${o.id}</td><td>${o.name}</td><td>${o.items.reduce((s,i)=>s+i.qty,0)} item(s)</td><td>${fmt(o.total)}</td>
+      <td><span class="pill ok">${STAGES[o.status]}</span></td>
+      <td><button class="btn btn-outline" style="padding:6px 12px;font-size:11px" onclick="openTrack('${o.id}')">View / Update</button></td></tr>`).join('');
+  }
+}
+
+/* ---------- SCROLL TOP BUTTON ---------- */
+window.addEventListener('scroll', ()=>{
+  document.getElementById('topBtn').classList.toggle('show', window.scrollY>500);
+});
+
+/* ---------- INIT ---------- */
+function init(){
+  renderCategories();
+  renderBestSellers();
+  renderNewArrivals();
+  renderTestimonials();
+  renderBlog();
+  renderFaq();
+  buildFilterChips();
+  startCountdown();
+  updateCartBadge();
+}
+init();
+</script>
+</body>
+</html>
