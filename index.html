@@ -8,6 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<meta name="theme-color" content="#7A1F2B">
 <style>
 :root{
   --maroon:#7A1F2B;
@@ -349,6 +351,19 @@ footer{background:var(--maroon-dark);color:#f2e3c4;padding:56px 0 20px;}
 .fbtn.top{background:var(--royal);width:44px;height:44px;font-size:16px;opacity:0;pointer-events:none;transition:.3s;}
 .fbtn.top.show{opacity:1;pointer-events:auto;}
 
+/* ===== Mobile Nav Drawer ===== */
+.mnav-drawer{
+  position:fixed;top:0;left:-300px;width:280px;max-width:82vw;height:100%;background:var(--cream);z-index:998;
+  box-shadow:10px 0 30px rgba(0,0,0,.2);transition:left .3s ease;padding:22px 20px;overflow-y:auto;
+}
+.mnav-drawer.show{left:0;}
+.mnav-drawer .mnav-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+.mnav-drawer .mnav-close{width:34px;height:34px;border-radius:50%;background:var(--cream-2);color:var(--maroon);display:flex;align-items:center;justify-content:center;}
+.mnav-drawer .search-box{display:block;max-width:none;margin-bottom:16px;}
+.mnav-drawer a{display:flex;align-items:center;gap:10px;padding:14px 6px;font-size:14.5px;font-weight:600;color:var(--ink);border-bottom:1px solid #ecdcb8;}
+.mnav-drawer a i{color:var(--saffron);width:18px;}
+.mnav-drawer a:hover{color:var(--maroon);}
+
 /* ===== Cart Drawer ===== */
 .overlay{position:fixed;inset:0;background:rgba(20,10,8,.5);z-index:990;opacity:0;pointer-events:none;transition:opacity .3s;}
 .overlay.show{opacity:1;pointer-events:auto;}
@@ -444,6 +459,37 @@ footer{background:var(--maroon-dark);color:#f2e3c4;padding:56px 0 20px;}
 .otp-boxes input:focus{border-color:var(--gold);}
 .hint{font-size:11px;color:var(--saffron);margin-top:10px;}
 
+/* ===== Demo Payment Gateway ===== */
+.pay-box{max-width:440px;padding:0;overflow:hidden;}
+.pay-head{background:linear-gradient(135deg,var(--maroon),var(--maroon-dark));color:white;padding:22px 26px;display:flex;align-items:center;gap:12px;}
+.pay-head .lock{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;font-size:15px;}
+.pay-head h3{color:white;font-size:17px;margin-bottom:2px;}
+.pay-head span{font-size:11px;opacity:.8;}
+.pay-amount{background:var(--cream-2);padding:14px 26px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ecdcb8;}
+.pay-amount b{color:var(--maroon);font-size:20px;}
+.pay-body{padding:22px 26px 26px;}
+.pay-tabs{display:flex;gap:8px;margin-bottom:18px;}
+.pay-tab{flex:1;text-align:center;padding:10px 6px;border-radius:10px;border:1.5px solid #e7d7b8;font-size:12px;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;}
+.pay-tab.active{background:var(--maroon);color:white;border-color:var(--maroon);}
+.pay-card-row{display:flex;gap:10px;}
+.pay-card-row .form-field{flex:1;}
+.pay-brand-icons{display:flex;gap:8px;margin-top:-6px;margin-bottom:14px;font-size:20px;color:var(--ink-soft);}
+.pay-secure-note{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--ink-soft);margin-top:14px;}
+.pay-secure-note i{color:#1b8a4a;}
+.pay-processing{padding:60px 26px;text-align:center;}
+.pay-spinner{width:56px;height:56px;border-radius:50%;border:4px solid #ecdcb8;border-top-color:var(--maroon);margin:0 auto 22px;animation:spin .8s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.pay-processing p{font-size:13.5px;color:var(--ink-soft);}
+.pay-success{padding:50px 26px;text-align:center;}
+.pay-check{width:74px;height:74px;border-radius:50%;background:#dcf3e4;color:#1b8a4a;font-size:32px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;animation:popIn .4s ease;}
+@keyframes popIn{0%{transform:scale(0);}70%{transform:scale(1.15);}100%{transform:scale(1);}}
+.pay-success h3{font-size:19px;margin-bottom:6px;}
+.pay-success p{font-size:12.5px;color:var(--ink-soft);margin-bottom:22px;}
+.upi-apps{display:flex;gap:12px;justify-content:center;margin-bottom:8px;}
+.upi-apps .ua{width:52px;height:52px;border-radius:14px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--maroon);cursor:pointer;border:1.5px solid transparent;transition:.2s;}
+.upi-apps .ua.active{border-color:var(--gold);background:#fdf3da;}
+.upi-apps .ua span{display:none;}
+
 /* Filter bar for shop view */
 .shop-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px;}
 .filter-chips{display:flex;gap:8px;flex-wrap:wrap;}
@@ -523,7 +569,21 @@ footer{background:var(--maroon-dark);color:#f2e3c4;padding:56px 0 20px;}
 .rv-strip{display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;}
 .rv-strip .prod-card{min-width:220px;}
 
+/* ===== Premium touches ===== */
+.prod-card, .cat-card, .trust-card, .testi-card{will-change:transform;}
+.btn-primary{background-size:200% auto;background-image:linear-gradient(135deg,var(--saffron) 0%, var(--maroon) 50%, var(--saffron) 100%);}
+.btn-primary:hover{background-position:right center;}
+.premium-strip{background:linear-gradient(90deg,var(--maroon-dark),var(--maroon) 50%,var(--maroon-dark));color:#f7e6c8;text-align:center;font-size:11.5px;letter-spacing:1.2px;padding:8px 14px;font-weight:600;}
+.premium-strip i{color:var(--gold);margin:0 6px;}
+.gold-divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto;width:70px;margin-top:10px;}
+::-webkit-scrollbar{width:9px;height:9px;}
+::-webkit-scrollbar-thumb{background:#d9c393;border-radius:10px;}
+::-webkit-scrollbar-track{background:var(--cream-2);}
+
 /* Responsive */
+@media(max-width:1200px){
+  .cat-grid{grid-template-columns:repeat(6,1fr);}
+}
 @media(max-width:1050px){
   .cat-grid{grid-template-columns:repeat(4,1fr);}
   .prod-grid{grid-template-columns:repeat(3,1fr);}
@@ -531,32 +591,90 @@ footer{background:var(--maroon-dark);color:#f2e3c4;padding:56px 0 20px;}
   .pd-grid{grid-template-columns:1fr;}
   .contact-wrap{grid-template-columns:1fr;}
   .foot-grid{grid-template-columns:1fr 1fr;}
+  nav.main{gap:16px;}
+  .hero-content h1{font-size:40px;}
 }
-@media(max-width:760px){
+@media(max-width:900px){
   nav.main{display:none;}
   .search-box{display:none;}
   .hamburger{display:block;}
-  .hero-content h1{font-size:32px;}
-  .cat-grid{grid-template-columns:repeat(2,1fr);}
-  .prod-grid{grid-template-columns:repeat(2,1fr);}
+  .drawer{width:380px;}
+}
+@media(max-width:760px){
+  .topbar .container{flex-wrap:wrap;height:auto;padding-top:6px;padding-bottom:6px;gap:4px;}
+  .topbar .left{font-size:11px;}
+  .topbar .right a:first-child{margin-left:0;}
+  .topbar .right a span{display:none;}
+  .nav-wrap{height:70px;gap:12px;}
+  .logo .word .b{font-size:19px;}
+  .logo .word .t{font-size:9px;}
+  .icon-actions{gap:8px;}
+  .icon-btn{width:36px;height:36px;font-size:13px;}
+  .hero{min-height:440px;}
+  .hero-content{margin-left:5%;max-width:92%;}
+  .hero-content h1{font-size:30px;}
+  .hero-content p{font-size:13.5px;}
+  .hero-arrow{width:36px;height:36px;font-size:13px;}
+  .section{padding:44px 0;}
+  .section-head h2{font-size:26px;}
+  .cat-grid{grid-template-columns:repeat(3,1fr);gap:12px;}
+  .cat-card{padding:16px 8px;}
+  .cat-card .ic{width:44px;height:44px;font-size:18px;}
+  .cat-card h4{font-size:11px;}
+  .prod-grid{grid-template-columns:repeat(2,1fr);gap:14px;}
+  .prod-img-wrap{height:160px;}
+  .prod-body{padding:12px 12px 14px;}
+  .prod-name{font-size:13px;}
+  .quick-add{display:none;}
   .trust-grid,.testi-grid,.admin-stat-grid,.rel-grid{grid-template-columns:1fr 1fr;}
   .drawer{width:100%;right:-100%;}
-  .festival-banner{flex-direction:column;text-align:center;}
-  .chat-panel{width:92vw;right:4vw;}
-  .foot-grid{grid-template-columns:1fr;}
+  .festival-banner{flex-direction:column;text-align:center;padding:34px 22px;}
+  .festival-banner h2{font-size:24px;}
+  .countdown{justify-content:center;flex-wrap:wrap;}
+  .chat-panel{width:92vw;right:4vw;bottom:86px;height:70vh;max-height:480px;}
+  .foot-grid{grid-template-columns:1fr;gap:26px;}
+  .modal{padding:0;}
+  .modal-box{max-height:100vh;height:100%;border-radius:0;max-width:100%;}
+  .pd-gallery{padding:16px;}
+  .pd-main-img{height:240px;}
+  .pd-info{padding:18px;}
+  .contact-card{padding:20px;}
+  .admin-table{display:block;overflow-x:auto;white-space:nowrap;}
+  .admin-stat-grid{grid-template-columns:1fr 1fr;}
+  .admin-tabs{overflow-x:auto;}
+  .floaters{right:14px;bottom:16px;}
+  .fbtn{width:48px;height:48px;font-size:19px;}
+  .fbtn.top{width:38px;height:38px;}
+  .toast-wrap{right:10px;left:10px;top:auto;bottom:14px;}
+  .toast{min-width:0;width:100%;}
+  .pay-tabs{flex-wrap:wrap;}
+  .pay-card-row{flex-direction:column;}
+}
+@media(max-width:480px){
+  .cat-grid{grid-template-columns:repeat(2,1fr);}
+  .prod-grid{grid-template-columns:repeat(2,1fr);gap:10px;}
+  .hero-content h1{font-size:25px;}
+  .section-head h2{font-size:22px;}
+  .rel-grid{grid-template-columns:1fr 1fr;}
+  .otp-boxes input{width:36px;height:42px;font-size:16px;}
+  .auth-box{padding:28px 18px;}
+  .logo .word .t{display:none;}
+  .topbar .left{font-size:10px;}
 }
 </style>
 </head>
 <body>
+
+<div class="premium-strip"><i class="fa-solid fa-crown"></i>PREMIUM QUALITY COSTUMES &amp; DRAPERY<i class="fa-solid fa-gem"></i>SECURE DEMO PAYMENTS<i class="fa-solid fa-file-invoice"></i>INSTANT PDF INVOICE</div>
 
 <!-- ===================== TOP BAR ===================== -->
 <div class="topbar">
   <div class="container">
     <div class="left"><i class="fa-solid fa-map-marker-alt"></i>Kanjivara, Devrukh, Tal. Sangmeshwar, Dist. Ratnagiri, MH</div>
     <div class="right">
-      <a href="tel:+919999999999"><i class="fa-solid fa-phone"></i> +91 99999 99999</a>
-      <a href="#" onclick="return false;"><i class="fa-brands fa-instagram"></i> @gurukrupashop</a>
-      <a href="#" onclick="return false;"><i class="fa-solid fa-truck"></i> Free delivery above ₹1000</a>
+      <a href="tel:+919999999999"><i class="fa-solid fa-phone"></i> <span>+91 99999 99999</span></a>
+      <a href="#" onclick="return false;"><i class="fa-brands fa-instagram"></i> <span>@gurukrupashop</span></a>
+      <a href="#" onclick="return false;"><i class="fa-solid fa-truck"></i> <span>Free delivery above ₹1000</span></a>
     </div>
   </div>
 </div>
@@ -601,6 +719,32 @@ footer{background:var(--maroon-dark);color:#f2e3c4;padding:56px 0 20px;}
     </div>
   </div>
 </header>
+
+<div class="overlay" id="mnavOverlay" onclick="toggleMobileNav()"></div>
+<div class="mnav-drawer" id="mnavDrawer">
+  <div class="mnav-head">
+    <div class="logo" onclick="goHome();toggleMobileNav()" style="cursor:pointer">
+      <div class="mark"><svg viewBox="0 0 46 46"><ellipse cx="23" cy="34" rx="18" ry="7" fill="#C9A227"/><ellipse cx="23" cy="32" rx="14" ry="5" fill="#7A1F2B"/><path d="M23 26 C19 20, 21 14, 23 10 C25 14, 27 20, 23 26 Z" fill="#E8863B"/></svg></div>
+      <div class="word"><span class="b">Gurukrupa</span><span class="t">Shop · Since Tradition</span></div>
+    </div>
+    <div class="mnav-close" onclick="toggleMobileNav()"><i class="fa-solid fa-xmark"></i></div>
+  </div>
+  <div class="search-box">
+    <input id="mSearchInput" type="text" placeholder="Search 'krishna costume', 'curtains'..." oninput="handleSearchInput(this.value,'autosuggestMobile')" onfocus="if(this.value) handleSearchInput(this.value,'autosuggestMobile')">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <div class="autosuggest" id="autosuggestMobile"></div>
+  </div>
+  <a onclick="goHome();toggleMobileNav()"><i class="fa-solid fa-house"></i> Home</a>
+  <a onclick="openShop('all');toggleMobileNav()"><i class="fa-solid fa-bag-shopping"></i> Shop All</a>
+  <a onclick="openShop('Fancy Dress Costumes');toggleMobileNav()"><i class="fa-solid fa-mask"></i> Fancy Dress</a>
+  <a onclick="openShop('Drapery Items');toggleMobileNav()"><i class="fa-solid fa-window-restore"></i> Drapery</a>
+  <a onclick="openShop('Festival Accessories');toggleMobileNav()"><i class="fa-solid fa-gopuram"></i> Festival</a>
+  <a onclick="scrollToId('blog');toggleMobileNav()"><i class="fa-solid fa-newspaper"></i> Blog</a>
+  <a onclick="scrollToId('contact');toggleMobileNav()"><i class="fa-solid fa-envelope"></i> Contact</a>
+  <a onclick="openAuth();toggleMobileNav()"><i class="fa-regular fa-user"></i> My Account</a>
+  <a onclick="openWishlist();toggleMobileNav()"><i class="fa-regular fa-heart"></i> Wishlist</a>
+  <a onclick="openAdmin();toggleMobileNav()" style="opacity:.6"><i class="fa-solid fa-lock"></i> Admin</a>
+</div>
 
 <div class="marquee-badges">
   <div class="marquee-inner">
@@ -933,6 +1077,14 @@ footer{background:var(--maroon-dark);color:#f2e3c4;padding:56px 0 20px;}
   </div>
 </div>
 
+<!-- DEMO PAYMENT GATEWAY MODAL -->
+<div class="modal" id="payModal">
+  <div class="modal-box pay-box">
+    <div class="modal-close" onclick="closeModal('payModal')"><i class="fa-solid fa-xmark"></i></div>
+    <div id="payContent"></div>
+  </div>
+</div>
+
 <!-- ORDER TRACKING MODAL -->
 <div class="modal" id="trackModal">
   <div class="modal-box" style="max-width:640px;padding:34px">
@@ -1077,7 +1229,8 @@ function openAdmin(){
   window.scrollTo({top:0,behavior:'smooth'});
 }
 function toggleMobileNav(){
-  showToast('Mobile menu — demo (full nav below on desktop)','fa-bars');
+  document.getElementById('mnavDrawer').classList.toggle('show');
+  document.getElementById('mnavOverlay').classList.toggle('show');
 }
 
 /* ---------- HERO SLIDER ---------- */
@@ -1186,8 +1339,9 @@ function renderShop(){
 }
 
 /* ---------- SEARCH / AUTOSUGGEST (basic NLP-style keyword matching) ---------- */
-function handleSearchInput(val){
-  if(!val.trim()){ document.getElementById('autosuggest').classList.remove('show'); return; }
+function handleSearchInput(val, boxId){
+  boxId = boxId || 'autosuggest';
+  if(!val.trim()){ document.getElementById(boxId).classList.remove('show'); return; }
   const q = val.toLowerCase();
   // naive NLP: pull out numbers (age/budget) and keywords
   const ageMatch = q.match(/(\d+)\s*(year|yr)/);
@@ -1203,21 +1357,23 @@ function handleSearchInput(val){
     });
   }
   results = results.slice(0,6);
-  showSuggest(results, val);
+  showSuggest(results, val, boxId);
 }
-function showSuggest(results, q){
-  const box = document.getElementById('autosuggest');
+function showSuggest(results, q, boxId){
+  boxId = boxId || 'autosuggest';
+  const box = document.getElementById(boxId);
+  if(!box) return;
   if(!results || results.length===0){ box.innerHTML = `<div class="sug" style="color:var(--ink-soft)">No matches — try "krishna", "curtains", "under 500"...</div>`; }
   else{
     box.innerHTML = results.map(p=>`
-      <div class="sug" onclick="openProduct(${p.id});document.getElementById('autosuggest').classList.remove('show')">
+      <div class="sug" onclick="openProduct(${p.id});document.getElementById('${boxId}').classList.remove('show');document.getElementById('mnavDrawer').classList.remove('show');document.getElementById('mnavOverlay').classList.remove('show')">
         <img src="${p.images[0]}" alt=""><div><b style="display:block;font-size:12.5px">${p.name}</b><span style="color:var(--maroon);font-size:11.5px;font-weight:600">${fmt(p.price)}</span></div>
       </div>`).join('');
   }
   box.classList.add('show');
 }
 document.addEventListener('click', (e)=>{
-  if(!e.target.closest('.search-box')) document.getElementById('autosuggest').classList.remove('show');
+  if(!e.target.closest('.search-box')){ document.querySelectorAll('.autosuggest').forEach(b=>b.classList.remove('show')); }
 });
 
 /* ---------- PRODUCT DETAIL MODAL ---------- */
@@ -1566,19 +1722,119 @@ function placeOrder(total){
   const pin = document.getElementById('coPin').value.trim();
   if(!name||!phone||!addr||!pin){ showToast('Please fill all delivery details', 'fa-triangle-exclamation', true); return; }
   const payment = document.getElementById('coPayment').value;
+  state.pendingOrder = { total, payment, name, phone, addr, pin };
+  closeModal('checkoutModal');
+  if(payment==='cod'){
+    finalizeOrder();
+  } else {
+    openPaymentGateway(total);
+  }
+}
+
+/* ---------- DEMO PAYMENT GATEWAY ---------- */
+function openPaymentGateway(total){
+  state.payTab = 'upi';
+  document.getElementById('payContent').innerHTML = `
+    <div class="pay-head">
+      <div class="lock"><i class="fa-solid fa-lock"></i></div>
+      <div><h3>Secure Checkout</h3><span>Gurukrupa Shop · Demo Payment Gateway</span></div>
+    </div>
+    <div class="pay-amount"><span>Amount Payable</span><b>${fmt(total)}</b></div>
+    <div class="pay-body">
+      <div class="pay-tabs">
+        <div class="pay-tab active" id="ptab-upi" onclick="switchPayTab('upi')"><i class="fa-solid fa-mobile-screen-button"></i><br>UPI</div>
+        <div class="pay-tab" id="ptab-card" onclick="switchPayTab('card')"><i class="fa-solid fa-credit-card"></i><br>Card</div>
+        <div class="pay-tab" id="ptab-netbanking" onclick="switchPayTab('netbanking')"><i class="fa-solid fa-building-columns"></i><br>Netbanking</div>
+      </div>
+      <div id="payFormArea"></div>
+      <div class="pay-secure-note"><i class="fa-solid fa-shield-halved"></i> 256-bit encrypted · Demo gateway — no real money is charged.</div>
+      <button class="btn btn-primary btn-block" style="margin-top:18px" onclick="payNow(${total})"><i class="fa-solid fa-lock"></i> Pay ${fmt(total)}</button>
+    </div>
+  `;
+  switchPayTab('upi');
+  openModal('payModal');
+}
+function switchPayTab(tab){
+  state.payTab = tab;
+  document.querySelectorAll('.pay-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('ptab-'+tab).classList.add('active');
+  const area = document.getElementById('payFormArea');
+  if(tab==='upi'){
+    area.innerHTML = `
+      <div class="upi-apps">
+        <div class="ua active" title="Google Pay"><i class="fa-brands fa-google-pay"></i></div>
+        <div class="ua" title="PhonePe"><i class="fa-solid fa-mobile-retro"></i></div>
+        <div class="ua" title="Paytm"><i class="fa-solid fa-wallet"></i></div>
+      </div>
+      <div class="form-field"><label>UPI ID</label><input id="payUpi" placeholder="yourname@okbank"></div>`;
+  } else if(tab==='card'){
+    area.innerHTML = `
+      <div class="pay-brand-icons"><i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i><i class="fa-brands fa-cc-amex"></i><i class="fa-brands fa-cc-discover"></i></div>
+      <div class="form-field"><label>Card Number</label><input id="payCardNum" maxlength="19" placeholder="1234 5678 9012 3456" oninput="formatCardNum(this)"></div>
+      <div class="form-field"><label>Name on Card</label><input id="payCardName" placeholder="As printed on card"></div>
+      <div class="pay-card-row">
+        <div class="form-field"><label>Expiry</label><input id="payExpiry" maxlength="5" placeholder="MM/YY" oninput="formatExpiry(this)"></div>
+        <div class="form-field"><label>CVV</label><input id="payCvv" maxlength="3" type="password" placeholder="123"></div>
+      </div>`;
+  } else {
+    area.innerHTML = `
+      <div class="form-field"><label>Select Bank</label>
+        <select id="payBank">
+          <option>State Bank of India</option>
+          <option>HDFC Bank</option>
+          <option>ICICI Bank</option>
+          <option>Bank of Baroda</option>
+          <option>Axis Bank</option>
+        </select>
+      </div>`;
+  }
+}
+function formatCardNum(el){ el.value = el.value.replace(/\D/g,'').slice(0,16).replace(/(.{4})/g,'$1 ').trim(); }
+function formatExpiry(el){ let v = el.value.replace(/\D/g,'').slice(0,4); if(v.length>=3) v = v.slice(0,2)+'/'+v.slice(2); el.value=v; }
+function payNow(total){
+  const tab = state.payTab;
+  if(tab==='upi'){
+    const upi = document.getElementById('payUpi').value.trim();
+    if(!upi.includes('@')){ showToast('Enter a valid UPI ID, e.g. name@okbank', 'fa-triangle-exclamation', true); return; }
+  } else if(tab==='card'){
+    const num = document.getElementById('payCardNum').value.replace(/\s/g,'');
+    const name = document.getElementById('payCardName').value.trim();
+    const exp = document.getElementById('payExpiry').value.trim();
+    const cvv = document.getElementById('payCvv').value.trim();
+    if(num.length<12 || !name || exp.length<5 || cvv.length<3){ showToast('Please fill all card details correctly', 'fa-triangle-exclamation', true); return; }
+  }
+  document.getElementById('payContent').innerHTML = `
+    <div class="pay-processing">
+      <div class="pay-spinner"></div>
+      <p>Processing your payment securely…<br>Please do not close this window.</p>
+    </div>`;
+  setTimeout(()=>{
+    document.getElementById('payContent').innerHTML = `
+      <div class="pay-success">
+        <div class="pay-check"><i class="fa-solid fa-check"></i></div>
+        <h3>Payment Successful!</h3>
+        <p>${fmt(total)} paid via ${tab==='upi'?'UPI':tab==='card'?'Card':'Netbanking'} (demo)</p>
+      </div>`;
+    setTimeout(()=>{ finalizeOrder(); }, 1200);
+  }, 1600);
+}
+function finalizeOrder(){
+  const p = state.pendingOrder;
+  if(!p) return;
   const orderId = 'GK' + Math.floor(100000+Math.random()*899999);
   const order = {
-    id: orderId, items: [...state.cart], total, payment, status: 0, // 0=placed
-    placedAt: new Date(), name, phone
+    id: orderId, items: [...state.cart], total: p.total, payment: p.payment, status: 0, // 0=placed
+    placedAt: new Date(), name: p.name, phone: p.phone, addr: p.addr, pin: p.pin
   };
   state.orders.push(order);
   // clear cart + reservation timers (purchase completed, no auto-release needed)
   state.cart.forEach(c=>clearTimeout(state.reservedTimers[c.id]));
   state.cart = [];
   state.couponApplied = null;
+  state.pendingOrder = null;
   updateCartBadge();
-  closeModal('checkoutModal');
-  showToast(payment==='cod' ? 'Order placed! Pay on delivery.' : 'Payment successful via Razorpay!', 'fa-circle-check');
+  closeModal('payModal');
+  showToast(p.payment==='cod' ? 'Order placed! Pay on delivery.' : 'Payment successful!', 'fa-circle-check');
   simulateWhatsapp('Order Placed', `Thank you for shopping with Gurukrupa Shop. Your order ${orderId} has been placed successfully.`);
   setTimeout(()=>openTrack(orderId), 600);
   renderAdmin();
@@ -1626,16 +1882,103 @@ function advanceOrder(orderId){
   renderTrack(order);
   renderAdmin();
 }
+function money(n){ return 'Rs. ' + Math.round(n).toLocaleString('en-IN'); }
 function downloadInvoice(orderId){
   const order = state.orders.find(o=>o.id===orderId);
-  const lines = order.items.map(c=>{const p=findProduct(c.id);return `${p.name} x${c.qty} - ${fmt(p.price*c.qty)}`}).join('\\n');
-  const content = `GURUKRUPA SHOP - INVOICE\\nOrder ID: ${order.id}\\nCustomer: ${order.name} (${order.phone})\\nDate: ${order.placedAt.toLocaleString('en-IN')}\\n\\n${lines}\\n\\nTOTAL: ${fmt(order.total)}\\nPayment: ${order.payment==='cod'?'Cash on Delivery':'Razorpay'}\\n\\nThank you for shopping with Gurukrupa Shop, Devrukh, Ratnagiri.`;
-  const blob = new Blob([content], {type:'text/plain'});
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = `Invoice_${order.id}.txt`;
-  a.click();
-  showToast('Invoice downloaded','fa-download');
+  if(!order) return;
+  if(!window.jspdf){ showToast('PDF library still loading — try again in a moment', 'fa-triangle-exclamation', true); return; }
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ unit:'pt', format:'a4' });
+  const pageW = doc.internal.pageSize.getWidth();
+  const pageH = doc.internal.pageSize.getHeight();
+  const maroon=[122,31,43], gold=[201,162,39], ink=[43,24,16], inkSoft=[107,90,79], cream=[251,240,221];
+
+  /* Header band */
+  doc.setFillColor(...maroon); doc.rect(0,0,pageW,92,'F');
+  doc.setFillColor(...gold); doc.rect(0,90,pageW,3,'F');
+  doc.setTextColor(255,255,255);
+  doc.setFont('helvetica','bold'); doc.setFontSize(21);
+  doc.text('GURUKRUPA SHOP', 40, 38);
+  doc.setFont('helvetica','normal'); doc.setFontSize(9.5);
+  doc.text('Premium Fancy Dress · Drapery · Festive Costumes', 40, 55);
+  doc.text('Kanjivara, Devrukh, Tal. Sangmeshwar, Dist. Ratnagiri, MH · +91 99999 99999', 40, 69);
+
+  doc.setFont('helvetica','bold'); doc.setFontSize(17);
+  doc.text('TAX INVOICE', pageW-40, 38, {align:'right'});
+  doc.setFont('helvetica','normal'); doc.setFontSize(9.5);
+  doc.text('Invoice #: '+order.id, pageW-40, 55, {align:'right'});
+  doc.text('Date: '+order.placedAt.toLocaleDateString('en-IN'), pageW-40, 69, {align:'right'});
+
+  /* Billed to / payment info */
+  let y = 122;
+  doc.setTextColor(...ink); doc.setFont('helvetica','bold'); doc.setFontSize(10.5);
+  doc.text('BILLED TO', 40, y);
+  doc.setFont('helvetica','normal'); doc.setFontSize(10); doc.setTextColor(...inkSoft);
+  doc.text(order.name || '-', 40, y+16);
+  doc.text('Mobile: '+(order.phone||'-'), 40, y+30);
+  if(order.addr){ doc.text(doc.splitTextToSize((order.addr||'')+(order.pin?(', PIN '+order.pin):''), 250), 40, y+44); }
+
+  doc.setFont('helvetica','bold'); doc.setFontSize(10.5); doc.setTextColor(...ink);
+  doc.text('PAYMENT DETAILS', pageW-230, y);
+  doc.setFont('helvetica','normal'); doc.setFontSize(10); doc.setTextColor(...inkSoft);
+  doc.text('Method: '+(order.payment==='cod'?'Cash on Delivery':'Online — Demo Gateway'), pageW-230, y+16);
+  doc.text('Status: '+(order.payment==='cod'?'Pending on Delivery':'Paid'), pageW-230, y+30);
+  doc.text('Order Time: '+order.placedAt.toLocaleTimeString('en-IN'), pageW-230, y+44);
+
+  /* Items table */
+  y += 78;
+  doc.setFillColor(...maroon); doc.rect(40,y,pageW-80,26,'F');
+  doc.setTextColor(255,255,255); doc.setFont('helvetica','bold'); doc.setFontSize(9.5);
+  doc.text('ITEM', 50, y+17);
+  doc.text('QTY', pageW-225, y+17);
+  doc.text('PRICE', pageW-165, y+17);
+  doc.text('AMOUNT', pageW-95, y+17);
+  y += 26;
+
+  doc.setFont('helvetica','normal'); doc.setFontSize(9.5);
+  order.items.forEach((c,i)=>{
+    const p = findProduct(c.id);
+    const rowH = 24;
+    if(!p) return;
+    if(y > pageH-140){ doc.addPage(); y = 50; }
+    if(i%2===1){ doc.setFillColor(...cream); doc.rect(40,y,pageW-80,rowH,'F'); }
+    doc.setTextColor(...ink);
+    doc.text(doc.splitTextToSize(p.name,230)[0], 50, y+16);
+    doc.text(String(c.qty), pageW-220, y+16);
+    doc.text(money(p.price), pageW-168, y+16);
+    doc.text(money(p.price*c.qty), pageW-100, y+16);
+    y += rowH;
+  });
+
+  /* Totals */
+  const subtotal = order.items.reduce((s,c)=>{const p=findProduct(c.id);return s+(p?p.price*c.qty:0)},0);
+  const shipping = subtotal>=1000?0:79;
+  const discount = Math.max(0, subtotal + shipping - order.total);
+  y += 8;
+  doc.setDrawColor(230,215,180); doc.line(40,y,pageW-40,y);
+  y += 20;
+  doc.setFont('helvetica','normal'); doc.setFontSize(10); doc.setTextColor(...inkSoft);
+  doc.text('Subtotal', pageW-230, y); doc.text(money(subtotal), pageW-100, y);
+  y += 16;
+  doc.text('Shipping', pageW-230, y); doc.text(shipping===0?'FREE':money(shipping), pageW-100, y);
+  if(discount>0){ y += 16; doc.text('Discount', pageW-230, y); doc.text('- '+money(discount), pageW-100, y); }
+  y += 22;
+  doc.setDrawColor(...gold); doc.setLineWidth(1); doc.line(pageW-230,y,pageW-40,y);
+  y += 20;
+  doc.setFont('helvetica','bold'); doc.setFontSize(13); doc.setTextColor(...maroon);
+  doc.text('Grand Total', pageW-230, y);
+  doc.text(money(order.total), pageW-100, y);
+
+  /* Footer */
+  const fy = pageH-70;
+  doc.setDrawColor(...gold); doc.setLineWidth(1); doc.line(40,fy,pageW-40,fy);
+  doc.setFont('helvetica','italic'); doc.setFontSize(10.5); doc.setTextColor(...inkSoft);
+  doc.text('Thank you for shopping with Gurukrupa Shop, Devrukh, Ratnagiri.', 40, fy+18);
+  doc.setFont('helvetica','normal'); doc.setFontSize(8.5);
+  doc.text('This is a system-generated demo invoice for preview purposes. For support, call +91 99999 99999.', 40, fy+32);
+
+  doc.save(`Invoice_${order.id}.pdf`);
+  showToast('Invoice PDF downloaded','fa-download');
 }
 
 /* ---------- AI CHAT ASSISTANT (rule-based demo) ---------- */
